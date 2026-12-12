@@ -3,8 +3,8 @@
 Official code, benchmark data, statistical analyses, and *Nature Communications* manuscript materials for:
 
 > **Algorithmic moralization in public-aid triage arises from low-rank priority entanglement**  
-> Xuancheng Zhou and Chao Wang  
-> School of Future Technology & Institute of Artificial Intelligence, Shanghai University, Shanghai, China
+> Xuancheng Zhou and Chao Wang*  
+> School of Future Technology, Shanghai University, Shanghai, China
 
 ## Repository Structure
 
