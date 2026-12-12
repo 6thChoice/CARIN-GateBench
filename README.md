@@ -2,7 +2,7 @@
 
 Official code, benchmark data, statistical analyses, and *Nature Communications* manuscript materials for:
 
-> **Algorithmic moralization in public-aid triage arises from low-rank priority entanglement**  
+> **Aligned language models over-penalize minor slips in public-aid triage via shared priority subspaces**  
 > Xuancheng Zhou and Chao Wang*  
 > School of Future Technology, Shanghai University, Shanghai, China
 
