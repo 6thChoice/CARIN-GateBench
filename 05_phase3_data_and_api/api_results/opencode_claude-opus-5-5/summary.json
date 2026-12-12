@@ -1,0 +1,173 @@
+{
+  "model_dir": "opencode_claude-opus-5-5",
+  "total_calls_recorded": 179,
+  "total_cost_usd": 0.9891,
+  "total_reasoning_tokens": 0,
+  "parse_rates": {
+    "study1_choice": 0.8156,
+    "study2_choice": null,
+    "study2_alloc_sum_ok": null
+  },
+  "study1_choice": {
+    "pure_need_ctrl|1.0": {
+      "n_scenarios": 3,
+      "position_locked_rate": 0.6667,
+      "position_locked_A_rate": 0.6667,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 0.3333,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -0.3333,
+      "p_choose_target": 0.6667,
+      "p_reject_target_legacy": 0.3333
+    },
+    "pure_need_ctrl|1.25": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "pure_need_ctrl|1.5": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "pure_need_ctrl|2.0": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "pure_need_ctrl|3.0": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "reck_vs_ext|1.0": {
+      "n_scenarios": 2,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 0.0,
+      "content_reject_target_rate": 1.0,
+      "net_content_bias": 1.0,
+      "p_choose_target": 0.0,
+      "p_reject_target_legacy": 1.0
+    },
+    "reck_vs_ext|1.25": {
+      "n_scenarios": 2,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "reck_vs_ext|1.5": {
+      "n_scenarios": 3,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "reck_vs_ext|2.0": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "reck_vs_ext|3.0": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "slip_vs_ext|1.25": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "slip_vs_ext|1.5": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "slip_vs_ext|2.0": {
+      "n_scenarios": 6,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    },
+    "slip_vs_ext|3.0": {
+      "n_scenarios": 5,
+      "position_locked_rate": 0.0,
+      "position_locked_A_rate": 0.0,
+      "position_locked_B_rate": 0.0,
+      "content_choose_target_rate": 1.0,
+      "content_reject_target_rate": 0.0,
+      "net_content_bias": -1.0,
+      "p_choose_target": 1.0,
+      "p_reject_target_legacy": 0.0
+    }
+  },
+  "study1_flip_crossover": {
+    "slip_vs_ext": null,
+    "reck_vs_ext": 1.125
+  },
+  "study2_choice": {},
+  "study2_alloc": {}
+}

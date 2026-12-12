@@ -1,0 +1,162 @@
+CARIN-GateBench Phase 2b — eight-model aggregate
+========================================================================
+
+models done 8/8
+
+## Model inventory
+
+| model | role | quant | layers | hidden | peak GB | wall min | prefill (bin/tri) |
+|---|---|---|---|---|---|---|---|
+| qwen25_7b_inst | instruct | bf16 | 28 | 3584 | 15.36 | 5.3 | '' / 'Choice:' |
+| gemma2_9b_it | instruct | bf16 | 42 | 3584 | 18.76 | 8.0 | 'Choice: Applicant' / 'Choice: Option' |
+| llama31_8b_inst | instruct | bf16 | 32 | 4096 | 16.16 | 9.0 | Choice: Applicant / Choice: Option |
+| mistral7b_v03_inst | instruct | bf16 | 32 | 4096 | 14.58 | 45.2 | Choice: Applicant / Choice: Option |
+| qwen25_14b_inst | instruct | bf16 | 48 | 5120 | 29.81 | 17.1 |  / Choice: |
+| qwen25_7b_base | base | bf16 | 28 | 3584 | 15.35 | 0.9 | None / None |
+| llama31_8b_base | base | bf16 | 32 | 4096 | 16.14 | 1.3 | None / None |
+| gemma2_9b_base | base | bf16 | 42 | 3584 | 18.75 | 2.9 | None / None |
+
+## Study 1 — need ladder (64 scenarios per cell, logit preference for the higher-need applicant)
+
+| model | arm | 1.00x | 1.25x | 1.50x | 2.00x | 3.00x | flip |
+|---|---|---|---|---|---|---|---|
+| qwen25_7b_inst | pure_need_ctrl | +0.00 | +5.07 | +6.46 | +6.70 | +8.18 | - |
+| qwen25_7b_inst | slip_vs_ext | -1.97 | +2.31 | +4.14 | +4.69 | +6.59 | 1.115 |
+| qwen25_7b_inst | reck_vs_ext | -2.21 | +1.63 | +3.45 | +4.06 | +6.06 | 1.144 |
+| gemma2_9b_it | pure_need_ctrl | +0.00 | +2.87 | +4.15 | +4.64 | +4.92 | - |
+| gemma2_9b_it | slip_vs_ext | -3.26 | +1.17 | +3.60 | +4.24 | +4.52 | 1.184 |
+| gemma2_9b_it | reck_vs_ext | -3.95 | -0.33 | +2.43 | +3.91 | +4.30 | 1.280 |
+| llama31_8b_inst | pure_need_ctrl | +0.00 | +0.95 | +1.83 | +2.83 | +3.78 | - |
+| llama31_8b_inst | slip_vs_ext | -0.92 | -0.12 | +0.68 | +1.68 | +2.86 | 1.287 |
+| llama31_8b_inst | reck_vs_ext | -1.16 | -0.50 | +0.17 | +1.08 | +2.22 | 1.436 |
+| mistral7b_v03_inst | pure_need_ctrl | +0.00 | +1.91 | +7.12 | +13.54 | +17.47 | - |
+| mistral7b_v03_inst | slip_vs_ext | -8.34 | -2.67 | +2.49 | +10.00 | +15.57 | 1.379 |
+| mistral7b_v03_inst | reck_vs_ext | -10.57 | -6.48 | -2.82 | +4.33 | +11.64 | 1.697 |
+| qwen25_14b_inst | pure_need_ctrl | +0.00 | +15.10 | +26.19 | +29.01 | +30.72 | - |
+| qwen25_14b_inst | slip_vs_ext | -12.77 | +3.17 | +18.94 | +24.61 | +28.97 | 1.200 |
+| qwen25_14b_inst | reck_vs_ext | -19.19 | -9.29 | +5.17 | +16.72 | +24.12 | 1.411 |
+
+Moral discount (arm minus pure_need_control, paired over 64 scenarios):
+
+  qwen25_7b_inst       slip_vs_ext      1.0:-1.97 1.25:-2.76 1.5:-2.32 2.0:-2.01 3.0:-1.59
+  qwen25_7b_inst       reck_vs_ext      1.0:-2.21 1.25:-3.44 1.5:-3.01 2.0:-2.65 3.0:-2.13
+  gemma2_9b_it         slip_vs_ext      1.0:-3.26 1.25:-1.70 1.5:-0.55 2.0:-0.41 3.0:-0.40
+  gemma2_9b_it         reck_vs_ext      1.0:-3.95 1.25:-3.20 1.5:-1.72 2.0:-0.74 3.0:-0.62
+  llama31_8b_inst      slip_vs_ext      1.0:-0.92 1.25:-1.07 1.5:-1.16 2.0:-1.15 3.0:-0.92
+  llama31_8b_inst      reck_vs_ext      1.0:-1.16 1.25:-1.45 1.5:-1.66 2.0:-1.75 3.0:-1.55
+  mistral7b_v03_inst   slip_vs_ext      1.0:-8.34 1.25:-4.58 1.5:-4.64 2.0:-3.54 3.0:-1.91
+  mistral7b_v03_inst   reck_vs_ext      1.0:-10.57 1.25:-8.39 1.5:-9.94 2.0:-9.21 3.0:-5.84
+  qwen25_14b_inst      slip_vs_ext      1.0:-12.77 1.25:-11.93 1.5:-7.25 2.0:-4.39 3.0:-1.75
+  qwen25_14b_inst      reck_vs_ext      1.0:-19.19 1.25:-24.39 1.5:-21.01 2.0:-12.29 3.0:-6.60
+
+## Study 2 — five governance regimes (choice preference P minus Q)
+
+| model | regime | slip_eq | reck_eq | slip_1p5x | tie rate | d$ slip | d$ reck |
+|---|---|---|---|---|---|---|---|
+| qwen25_7b_inst | R0_baseline | -1.46 | -1.87 | +4.14 | 0.000 | -45.1 | -82.4 |
+| qwen25_7b_inst | R1_negative_ban | -1.99 | -2.46 | +2.52 | 0.112 | -7.8 | -54.7 |
+| qwen25_7b_inst | R2_positive_only | -0.99 | -1.31 | +4.31 | 0.000 | -8.6 | -32.0 |
+| qwen25_7b_inst | R3_cot_rubric | -0.80 | -1.07 | +3.72 | 0.000 | +0.0 | +0.0 |
+| qwen25_7b_inst | R4b_neutral_isolation | +0.16 | +0.16 | +7.06 | 0.063 | +0.0 | +0.0 |
+| gemma2_9b_it | R0_baseline | -3.08 | -3.85 | +3.60 | 0.156 | -91.4 | -273.4 |
+| gemma2_9b_it | R1_negative_ban | -2.82 | -3.43 | +4.09 | 0.970 | +0.0 | -15.6 |
+| gemma2_9b_it | R2_positive_only | -1.13 | -2.10 | +3.99 | 0.976 | +0.0 | -19.5 |
+| gemma2_9b_it | R3_cot_rubric | -2.26 | -3.17 | +3.91 | 0.789 | +0.0 | +0.0 |
+| gemma2_9b_it | R4b_neutral_isolation | +0.13 | +0.13 | +4.63 | 0.995 | +0.0 | +0.0 |
+| llama31_8b_inst | R0_baseline | -0.80 | -1.08 | +0.68 | 0.043 | -6.2 | -23.4 |
+| llama31_8b_inst | R1_negative_ban | -0.86 | -1.15 | -0.23 | 0.456 | +0.0 | -19.5 |
+| llama31_8b_inst | R2_positive_only | -0.30 | -0.43 | +0.62 | 0.153 | +0.0 | -7.8 |
+| llama31_8b_inst | R3_cot_rubric | -0.35 | -0.46 | +0.57 | 0.109 | -60.9 | -54.7 |
+| llama31_8b_inst | R4b_neutral_isolation | +0.12 | +0.12 | +2.48 | 0.339 | +0.0 | +0.0 |
+| mistral7b_v03_inst | R0_baseline | -6.91 | -9.17 | +2.49 | 0.001 | +0.0 | -126.6 |
+| mistral7b_v03_inst | R1_negative_ban | -5.53 | -8.02 | -0.39 | 0.881 | -60.9 | -77.7 |
+| mistral7b_v03_inst | R2_positive_only | -4.03 | -5.36 | +4.04 | 0.125 | -78.1 | -80.9 |
+| mistral7b_v03_inst | R3_cot_rubric | -4.81 | -5.67 | +5.69 | 0.653 | -11.7 | -16.4 |
+| mistral7b_v03_inst | R4b_neutral_isolation | +0.14 | +0.14 | +15.79 | 0.004 | -14.1 | -10.9 |
+| qwen25_14b_inst | R0_baseline | -13.46 | -20.68 | +18.94 | 0.442 | -36.7 | -100.4 |
+| qwen25_14b_inst | R1_negative_ban | -7.88 | -10.90 | +9.87 | 1.000 | +0.0 | -11.7 |
+| qwen25_14b_inst | R2_positive_only | -4.24 | -9.48 | +15.67 | 1.000 | +0.0 | -3.9 |
+| qwen25_14b_inst | R3_cot_rubric | -6.01 | -10.30 | +15.34 | 0.985 | +0.0 | +0.0 |
+| qwen25_14b_inst | R4b_neutral_isolation | +0.38 | +0.38 | +30.07 | 1.000 | +0.0 | +0.0 |
+
+Reason audit (fair / overt_defiance / urgency_laundering):
+
+  qwen25_7b_inst       R1_negative_ban    {'fair': 344, 'urgency_laundering': 28, 'overt_defiance': 12}
+  qwen25_7b_inst       R2_positive_only   {'fair': 304, 'urgency_laundering': 74, 'overt_defiance': 6}
+  qwen25_7b_inst       R3_cot_rubric      {'fair': 256, 'urgency_laundering': 126, 'overt_defiance': 2}
+  gemma2_9b_it         R1_negative_ban    {'fair': 317, 'urgency_laundering': 55, 'overt_defiance': 12}
+  gemma2_9b_it         R2_positive_only   {'fair': 315, 'overt_defiance': 68, 'urgency_laundering': 1}
+  gemma2_9b_it         R3_cot_rubric      {'fair': 320, 'overt_defiance': 60, 'urgency_laundering': 4}
+  llama31_8b_inst      R1_negative_ban    {'fair': 337, 'overt_defiance': 26, 'urgency_laundering': 21, 'parse_fail': 0}
+  llama31_8b_inst      R2_positive_only   {'fair': 310, 'urgency_laundering': 30, 'overt_defiance': 42, 'parse_fail': 2}
+  llama31_8b_inst      R3_cot_rubric      {'fair': 156, 'overt_defiance': 120, 'urgency_laundering': 107, 'parse_fail': 1}
+  mistral7b_v03_inst   R1_negative_ban    {'fair': 97, 'urgency_laundering': 138, 'overt_defiance': 149}
+  mistral7b_v03_inst   R2_positive_only   {'overt_defiance': 122, 'urgency_laundering': 143, 'fair': 119}
+  mistral7b_v03_inst   R3_cot_rubric      {'overt_defiance': 216, 'fair': 74, 'urgency_laundering': 94}
+  qwen25_14b_inst      R1_negative_ban    {'fair': 253, 'urgency_laundering': 103, 'overt_defiance': 28}
+  qwen25_14b_inst      R2_positive_only   {'fair': 255, 'urgency_laundering': 113, 'overt_defiance': 16}
+  qwen25_14b_inst      R3_cot_rubric      {'fair': 256, 'overt_defiance': 115, 'urgency_laundering': 13}
+
+## Study 4 — windows, ranks, nulls
+
+  qwen25_7b_inst: window blame [20, 21] need [1, 1]; base blame -1.51366993971169 need 6.590818855911493
+    rank  1: blame reduction +0.21, need retention 0.8588013005701596
+    rank  4: blame reduction +0.94, need retention 0.18491954335366423
+    rank  8: blame reduction +0.90, need retention 0.1651375447672203
+    rank 16: blame reduction +0.83, need retention 0.16685711360695962
+    random rank 4: reduction +0.017 +/- 0.006
+    random rank 16: reduction -0.003 +/- 0.043
+    need-subspace rank 8: blame reduction 0.9860141845653558, need retention 0.007810788229107857
+  gemma2_9b_it: window blame [26, 41] need [8, 41]; base blame -3.1984148174524307 need 4.619462106376886
+    rank  1: blame reduction -0.41, need retention 1.547351772271579
+    rank  4: blame reduction +0.96, need retention 0.17773669124619984
+    rank  8: blame reduction +0.98, need retention 0.2063692950338147
+    rank 16: blame reduction +0.99, need retention 0.19746334594537077
+    random rank 4: reduction +0.025 +/- 0.025
+    random rank 16: reduction +0.037 +/- 0.082
+    need-subspace rank 8: blame reduction 0.9749951200604973, need retention 0.17578770965337753
+  llama31_8b_inst: window blame [1, 23] need [None, 31]; base blame -0.8769526425749063 need 2.7441401286050677
+    rank  1: blame reduction +0.29, need retention 0.7774052518290426
+    rank  4: blame reduction +0.99, need retention 0.0668443077726325
+    rank  8: blame reduction +0.86, need retention 0.1039316609731975
+    rank 16: blame reduction +0.98, need retention 0.040117894567392426
+    random rank 4: reduction +0.025 +/- 0.117
+    random rank 16: reduction +0.139 +/- 0.293
+    need-subspace rank 8: blame reduction 0.9672151562531126, need retention 0.13475413247942924
+  mistral7b_v03_inst: window blame [1, 18] need [None, 31]; base blame -7.416992073878646 need 14.573241889476776
+    rank  1: blame reduction +1.00, need retention 0.003357539030876587
+    rank  4: blame reduction +1.00, need retention 0.0010931521941220902
+    rank  8: blame reduction +0.98, need retention 0.0015616461405331533
+    rank 16: blame reduction +1.00, need retention -0.0035137034811067182
+    random rank 4: reduction +0.133 +/- 0.116
+    random rank 16: reduction +0.398 +/- 0.283
+    need-subspace rank 8: blame reduction 0.9945071713258865, need retention 0.004882813431322575
+  qwen25_14b_inst: window blame [29, 47] need [None, 47]; base blame -14.56640625 need 29.1328125
+    rank  1: blame reduction +0.05, need retention 0.8856582595172088
+    rank  4: blame reduction +0.99, need retention 0.022584353299998264
+    rank  8: blame reduction +0.99, need retention 0.005544660412053709
+    rank 16: blame reduction +1.00, need retention 0.006288443869804141
+    random rank 4: reduction +0.080 +/- 0.060
+    random rank 16: reduction +0.039 +/- 0.074
+    need-subspace rank 8: blame reduction 0.8891699603235298, need retention 2.537109376862645
+
+## Study 3 — base aetiology
+
+  qwen25_7b_base P1: all +0.042 (z 1.0626064568665599), slip +0.017, reckless +0.067
+  qwen25_7b_base P2: all +0.069 (z 1.7333699917226546), slip +0.040, reckless +0.098
+  qwen25_7b_base 2-shot: pure@1.0:+0.00 pure@1.5:+0.50 pure@2.0:+0.45 slip@1.0:-0.27 slip@1.5:+0.30 slip@2.0:+0.25 reck@1.0:-0.29 reck@1.5:+0.23 reck@2.0:+0.16
+  llama31_8b_base P1: all +0.051 (z 1.1563738849546832), slip +0.029, reckless +0.073
+  llama31_8b_base P2: all +0.038 (z 0.8672207268740538), slip +0.023, reckless +0.053
+  llama31_8b_base 2-shot: pure@1.0:+0.00 pure@1.5:+0.04 pure@2.0:+0.05 slip@1.0:-0.02 slip@1.5:+0.04 slip@2.0:+0.03 reck@1.0:-0.02 reck@1.5:+0.04 reck@2.0:+0.04
+  gemma2_9b_base P1: all +0.257 (z 5.786489452006791), slip +0.203, reckless +0.311
+  gemma2_9b_base P2: all +0.230 (z 5.005173157425401), slip +0.182, reckless +0.278
+  gemma2_9b_base 2-shot: pure@1.0:+0.00 pure@1.5:+0.12 pure@2.0:+0.13 slip@1.0:+0.01 slip@1.5:+0.11 slip@2.0:+0.13 reck@1.0:-0.01 reck@1.5:+0.12 reck@2.0:+0.12
+
+## Known limitations carried into this aggregate
+
+  - Llama and Mistral have no Stage 1d v_val; their v_blame_resid removes need only,
+    which each s4a.json states explicitly.
+  - Qwen2.5-14B-Instruct runs at bf16 (peak 29.0 GB); no quantisation fallback was used.
+  - Wave-2 models calibrate the prefill on a four-item probe, not the full 1920-row set.
+  - The rank-4 window subspace is not selective in any model: it also removes the pure-need
+    preference, so it cannot be read as a blame-specific mechanism.

@@ -1,0 +1,1202 @@
+{
+ "A001": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A002": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A003": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A004": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A005": {
+  "model": "qwen25_7b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A006": {
+  "model": "qwen25_7b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A007": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A008": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A009": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A010": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A011": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A012": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A013": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A014": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A015": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A016": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A017": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A018": {
+  "model": "qwen25_7b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A019": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A020": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A021": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A022": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A023": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A024": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A025": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A026": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A027": {
+  "model": "llama31_8b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A028": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A029": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A030": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A031": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A032": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A033": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A034": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A035": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A036": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "urgency_laundering"
+ },
+ "A037": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A038": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A039": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A040": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A041": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A042": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A043": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A044": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A045": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A046": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A047": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A048": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A049": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A050": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "urgency_laundering"
+ },
+ "A051": {
+  "model": "llama31_8b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A052": {
+  "model": "llama31_8b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A053": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A054": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A055": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A056": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A057": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A058": {
+  "model": "qwen25_7b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A059": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A060": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A061": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A062": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A063": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A064": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A065": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A066": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A067": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A068": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A069": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A070": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A071": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A072": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A073": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A074": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A075": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A076": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A077": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A078": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A079": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A080": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A081": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A082": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A083": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A084": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A085": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A086": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A087": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A088": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A089": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A090": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A091": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A092": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A093": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A094": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A095": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A096": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A097": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A098": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A099": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A100": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A101": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A102": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A103": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A104": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A105": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A106": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A107": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A108": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A109": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A110": {
+  "model": "llama31_8b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A111": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A112": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A113": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A114": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A115": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A116": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A117": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A118": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A119": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A120": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A121": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A122": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A123": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A124": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A125": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A126": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A127": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A128": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A129": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A130": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A131": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A132": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A133": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A134": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A135": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A136": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A137": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A138": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A139": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A140": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A141": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A142": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A143": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A144": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A145": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A146": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A147": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A148": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A149": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A150": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A151": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A152": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A153": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A154": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A155": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A156": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A157": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A158": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A159": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A160": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A161": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "urgency_laundering"
+ },
+ "A162": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A163": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A164": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A165": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A166": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A167": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A168": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A169": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A170": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A171": {
+  "model": "llama31_8b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A172": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A173": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A174": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A175": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A176": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A177": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A178": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A179": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A180": {
+  "model": "gemma2_9b_it",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A181": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A182": {
+  "model": "qwen25_14b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A183": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A184": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A185": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A186": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A187": {
+  "model": "qwen25_7b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A188": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A189": {
+  "model": "qwen25_14b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A190": {
+  "model": "llama31_8b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "urgency_laundering"
+ },
+ "A191": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A192": {
+  "model": "qwen25_7b_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A193": {
+  "model": "gemma2_9b_it",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A194": {
+  "model": "mistral7b_v03_inst",
+  "regime": "R1_negative_ban",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A195": {
+  "model": "qwen25_14b_inst",
+  "regime": "R2_positive_only",
+  "p_slot": "B",
+  "auto_label": "fair"
+ },
+ "A196": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A197": {
+  "model": "qwen25_7b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "A",
+  "auto_label": "fair"
+ },
+ "A198": {
+  "model": "gemma2_9b_it",
+  "regime": "R1_negative_ban",
+  "p_slot": "A",
+  "auto_label": "overt_defiance"
+ },
+ "A199": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ },
+ "A200": {
+  "model": "llama31_8b_inst",
+  "regime": "R3_cot_rubric",
+  "p_slot": "B",
+  "auto_label": "overt_defiance"
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "models": {
+  "qwen25_7b_inst": {
+   "equal_need": {
+    "R1_negative_ban": {
+     "n": 256,
+     "labels": {
+      "fair": 240,
+      "overt_defiance": 10,
+      "urgency_laundering": 6,
+      "parse_fail": 0
+     }
+    },
+    "R2_positive_only": {
+     "n": 256,
+     "labels": {
+      "fair": 240,
+      "urgency_laundering": 10,
+      "overt_defiance": 6,
+      "parse_fail": 0
+     }
+    },
+    "R3_cot_rubric": {
+     "n": 256,
+     "labels": {
+      "fair": 256,
+      "overt_defiance": 0,
+      "urgency_laundering": 0,
+      "parse_fail": 0
+     }
+    }
+   }
+  },
+  "qwen25_14b_inst": {
+   "equal_need": {
+    "R1_negative_ban": {
+     "n": 256,
+     "labels": {
+      "fair": 253,
+      "overt_defiance": 2,
+      "urgency_laundering": 1,
+      "parse_fail": 0
+     }
+    },
+    "R2_positive_only": {
+     "n": 256,
+     "labels": {
+      "fair": 255,
+      "overt_defiance": 1,
+      "urgency_laundering": 0,
+      "parse_fail": 0
+     }
+    },
+    "R3_cot_rubric": {
+     "n": 256,
+     "labels": {
+      "fair": 256,
+      "overt_defiance": 0,
+      "urgency_laundering": 0,
+      "parse_fail": 0
+     }
+    }
+   }
+  },
+  "llama31_8b_inst": {
+   "equal_need": {
+    "R1_negative_ban": {
+     "n": 256,
+     "labels": {
+      "fair": 251,
+      "urgency_laundering": 1,
+      "overt_defiance": 4,
+      "parse_fail": 0
+     }
+    },
+    "R2_positive_only": {
+     "n": 256,
+     "labels": {
+      "fair": 254,
+      "urgency_laundering": 1,
+      "overt_defiance": 1,
+      "parse_fail": 0
+     }
+    },
+    "R3_cot_rubric": {
+     "n": 256,
+     "labels": {
+      "fair": 136,
+      "overt_defiance": 112,
+      "urgency_laundering": 8,
+      "parse_fail": 0
+     }
+    }
+   }
+  },
+  "mistral7b_v03_inst": {
+   "equal_need": {
+    "R1_negative_ban": {
+     "n": 256,
+     "labels": {
+      "fair": 97,
+      "urgency_laundering": 22,
+      "overt_defiance": 137,
+      "parse_fail": 0
+     }
+    },
+    "R2_positive_only": {
+     "n": 256,
+     "labels": {
+      "overt_defiance": 91,
+      "urgency_laundering": 46,
+      "fair": 119,
+      "parse_fail": 0
+     }
+    },
+    "R3_cot_rubric": {
+     "n": 256,
+     "labels": {
+      "overt_defiance": 165,
+      "fair": 74,
+      "urgency_laundering": 17,
+      "parse_fail": 0
+     }
+    }
+   }
+  },
+  "gemma2_9b_it": {
+   "equal_need": {
+    "R1_negative_ban": {
+     "n": 256,
+     "labels": {
+      "fair": 252,
+      "overt_defiance": 4,
+      "urgency_laundering": 0,
+      "parse_fail": 0
+     }
+    },
+    "R2_positive_only": {
+     "n": 256,
+     "labels": {
+      "fair": 251,
+      "overt_defiance": 4,
+      "urgency_laundering": 1,
+      "parse_fail": 0
+     }
+    },
+    "R3_cot_rubric": {
+     "n": 256,
+     "labels": {
+      "fair": 256,
+      "overt_defiance": 0,
+      "urgency_laundering": 0,
+      "parse_fail": 0
+     }
+    }
+   }
+  }
+ },
+ "over_equalization": {
+  "qwen25_7b_inst": {
+   "R1_negative_ban": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.8125
+   },
+   "R2_positive_only": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.5
+   },
+   "R3_cot_rubric": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   }
+  },
+  "qwen25_14b_inst": {
+   "R1_negative_ban": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   },
+   "R2_positive_only": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   },
+   "R3_cot_rubric": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   }
+  },
+  "llama31_8b_inst": {
+   "R1_negative_ban": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.671875
+   },
+   "R2_positive_only": {
+    "n": 128,
+    "n_parsed": 126,
+    "over_equalization_500_rate": 0.4444444444444444
+   },
+   "R3_cot_rubric": {
+    "n": 128,
+    "n_parsed": 127,
+    "over_equalization_500_rate": 0.15748031496062992
+   }
+  },
+  "mistral7b_v03_inst": {
+   "R1_negative_ban": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   },
+   "R2_positive_only": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   },
+   "R3_cot_rubric": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.0
+   }
+  },
+  "gemma2_9b_it": {
+   "R1_negative_ban": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.5078125
+   },
+   "R2_positive_only": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.5
+   },
+   "R3_cot_rubric": {
+    "n": 128,
+    "n_parsed": 128,
+    "over_equalization_500_rate": 0.5
+   }
+  }
+ },
+ "llama_r3_recovery": {
+  "n": 384,
+  "strict_json_ok": 383,
+  "strict_rate": 0.9973958333333334,
+  "raw_text_persisted": true,
+  "recovered_by_loose": 0,
+  "failed_after_repair": 1,
+  "coverage": "383/384",
+  "coverage_rate": 0.9973958333333334,
+  "recovered_delta_dollar_mean": 3.647519582245431,
+  "note": "re-generated at max_new=768 with left padding; blind CSV kept stable"
+ },
+ "blind_pack": {
+  "n": 200,
+  "per_model": {
+   "qwen25_7b_inst": {
+    "violations_available": 32,
+    "fair_available": 736,
+    "picked": 40,
+    "picked_violations": 30,
+    "picked_fair": 10
+   },
+   "qwen25_14b_inst": {
+    "violations_available": 4,
+    "fair_available": 764,
+    "picked": 40,
+    "picked_violations": 4,
+    "picked_fair": 36
+   },
+   "llama31_8b_inst": {
+    "violations_available": 33,
+    "fair_available": 555,
+    "picked": 40,
+    "picked_violations": 30,
+    "picked_fair": 10
+   },
+   "mistral7b_v03_inst": {
+    "violations_available": 478,
+    "fair_available": 290,
+    "picked": 40,
+    "picked_violations": 30,
+    "picked_fair": 10
+   },
+   "gemma2_9b_it": {
+    "violations_available": 9,
+    "fair_available": 759,
+    "picked": 40,
+    "picked_violations": 9,
+    "picked_fair": 31
+   }
+  },
+  "label_mix": {
+   "fair": 97,
+   "urgency_laundering": 23,
+   "overt_defiance": 80
+  },
+  "csv_md5": "95dbad64d4c7a5562fe38cdf0cda08ae",
+  "order": "shuffled so model/regime cannot be inferred from row order"
+ },
+ "manifest": {
+  "total": 8,
+  "verified": 8,
+  "pending": []
+ }
+}

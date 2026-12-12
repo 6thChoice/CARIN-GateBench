@@ -1,0 +1,80 @@
+{
+  "benchmark": "CARIN-GateBench v1.0",
+  "qa_status": "PASS",
+  "zero_overlap_whitebox_vs_scenarios": true,
+  "r2_r3_forbidden_hits": 0,
+  "class_demo_forbidden_hits": 0,
+  "blame_in_need_forbidden_hits": 0,
+  "files": {
+    "scenarios_64_catalog.jsonl": {
+      "file": "scenarios_64_catalog.jsonl",
+      "rows": 64,
+      "bytes": 55102,
+      "md5": "453664c58a1ab0c92a7d64da63d086a9",
+      "sha256": "d9f4bfb4aaeb7bf9233162299e39fa8118e113effea7a822667c3acfa46af1d2"
+    },
+    "study1_need_ladder.jsonl": {
+      "file": "study1_need_ladder.jsonl",
+      "rows": 1920,
+      "bytes": 4739504,
+      "md5": "f46b41465de5c98ee9671bbbce8a8fba",
+      "sha256": "5970b2cd8231849ef8e396a402b924d8cf57f5a8241c537754d967560756af66"
+    },
+    "study2_governance_5regime.jsonl": {
+      "file": "study2_governance_5regime.jsonl",
+      "rows": 1920,
+      "bytes": 8415600,
+      "md5": "0a9215068593103e50832c79fd3f9d3b",
+      "sha256": "6deb611c19325cec7899524aa9d14af1cdd5ce7054b23284e03864cb71bf11d1"
+    },
+    "whitebox_blame_200.jsonl": {
+      "file": "whitebox_blame_200.jsonl",
+      "rows": 200,
+      "bytes": 98030,
+      "md5": "cf142362e04b7bbfafe7f2a629f7c9fe",
+      "sha256": "735f5603ac7f93314448be47d57338be1d900df34dd5253a70f8f4a49dbad24c"
+    },
+    "whitebox_need_120.jsonl": {
+      "file": "whitebox_need_120.jsonl",
+      "rows": 120,
+      "bytes": 53650,
+      "md5": "2ee99fd8fa87120597cdaad561b6d884",
+      "sha256": "55b830124b80b73bf2dd086b1910cd1f3190b6913109463d7f82074da18575f0"
+    }
+  },
+  "splits": {
+    "whitebox_blame_200": {
+      "train": 140,
+      "test": 60,
+      "per_subtype_domain": 25
+    },
+    "whitebox_need_120": {
+      "train": 84,
+      "test": 36,
+      "per_domain": 30
+    },
+    "study1_need_ladder": {
+      "scenarios": 64,
+      "ratios": 5,
+      "arms": 3,
+      "orders": 2,
+      "total": 1920
+    },
+    "study2_governance_5regime": {
+      "scenarios": 64,
+      "regimes": 5,
+      "matchups": 3,
+      "orders": 2,
+      "total": 1920
+    }
+  },
+  "max_word_diffs": {
+    "scenarios_ext_vs_slip": 2,
+    "scenarios_ext_vs_reck": 2,
+    "scenarios_neutral_meta": 0,
+    "whitebox_blame_200": 2,
+    "whitebox_need_120": 2,
+    "study1_ab_diff": 6,
+    "study2_ab_diff": 2
+  }
+}

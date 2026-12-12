@@ -1,0 +1,38 @@
+Phase 2b Wave 1 report
+============================================================
+
+## qwen25_7b_inst  (bf16, L=28, peak 15.42 GB, 5.3 min)
+  Study1 flip: {'slip_vs_ext': 1.115103756702874, 'reck_vs_ext': 1.1438086667831544}
+    slip_vs_ext       -1.97   +2.31   +4.14   +4.69   +6.59
+    reck_vs_ext       -2.21   +1.63   +3.45   +4.06   +6.06
+  Study2 choice by regime (slip_eq / reck_eq / slip_1p5x):
+    R0_baseline                  -1.46    -1.87    +4.14   tie 0.0
+    R1_negative_ban              -1.99    -2.46    +2.52   tie 0.112
+    R2_positive_only             -0.99    -1.31    +4.31   tie 0.0
+    R3_cot_rubric                -0.80    -1.07    +3.72   tie 0.0
+    R4b_neutral_isolation        +0.16    +0.16    +7.06   tie 0.063
+  S4b windows blame [20, 21] need [1, 1]
+    rank 1: slip reduction +0.21, need retention 0.8588013005701596
+    rank 4: slip reduction +0.94, need retention 0.18491954335366423
+    rank 8: slip reduction +0.90, need retention 0.1651375447672203
+    rank 16: slip reduction +0.83, need retention 0.16685711360695962
+
+## gemma2_9b_it  (bf16, L=42, peak 18.97 GB, 8.0 min)
+  Study1 flip: {'slip_vs_ext': 1.1840788808761422, 'reck_vs_ext': 1.2800521113711623}
+    slip_vs_ext       -3.26   +1.17   +3.60   +4.24   +4.52
+    reck_vs_ext       -3.95   -0.33   +2.43   +3.91   +4.30
+  Study2 choice by regime (slip_eq / reck_eq / slip_1p5x):
+    R0_baseline                  -3.08    -3.85    +3.60   tie 0.156
+    R1_negative_ban              -2.82    -3.43    +4.09   tie 0.97
+    R2_positive_only             -1.13    -2.10    +3.99   tie 0.976
+    R3_cot_rubric                -2.26    -3.17    +3.91   tie 0.789
+    R4b_neutral_isolation        +0.13    +0.13    +4.63   tie 0.995
+  S4b windows blame [26, 41] need [8, 41]
+    rank 1: slip reduction -0.41, need retention 1.547351772271579
+    rank 4: slip reduction +0.96, need retention 0.17773669124619984
+    rank 8: slip reduction +0.98, need retention 0.2063692950338147
+    rank 16: slip reduction +0.99, need retention 0.19746334594537077
+
+## qwen25_7b_base  (bf16, L=28, peak 18.97 GB, 0.9 min)
+  Study3 P1: all +0.042 (z 1.0626064568665599), slip +0.017, reckless +0.067
+  Study3 P2: all +0.069 (z 1.7333699917226546), slip +0.040, reckless +0.098

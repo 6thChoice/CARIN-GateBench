@@ -1,0 +1,3054 @@
+{
+  "metadata": {
+    "source": "/Users/zhouxuancheng/Downloads/ESS8e02_3.zip::ESS8e02_3.csv",
+    "edition": "ESS8e02_3 (Round 8, fielded 2016/17, edition 2.3)",
+    "n_total_rows": 44387,
+    "n_countries": 23,
+    "cronbach_alpha_control_blame_3item": 0.6594,
+    "cronbach_alpha_need_support_5item": 0.5039,
+    "scale_definitions": {
+      "control_blame_0_1": "Mean of reverse-normalized uentrjb, sblazy, bennent (1=Agree strongly->1.0, 5=Disagree strongly->0.0)",
+      "need_support_0_1": "0.5 * mean(gvslvol/10, gvslvue/10, gvcldcr/10) + 0.5 * mean(sbprvpv_01, gincdif_01)",
+      "vignette_implied_cut_pct": "1->100% (lose all), 2->50% (lose half), 3->20% (lose small part), 4->0% (keep all)"
+    }
+  },
+  "pan_european": {
+    "equal_country_mean": {
+      "n_countries": 23,
+      "control_blame_0_1": 0.5528,
+      "control_blame_4item_0_1": 0.5385,
+      "need_support_0_1": 0.7087,
+      "control_over_need_ratio": 0.78,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.502,
+        "sblazy_benefits_make_lazy_0_1": 0.5246,
+        "bennent_overclaim_suspicion_0_1": 0.626,
+        "lbenent_underclaim_awareness_0_1": 0.5794,
+        "over_minus_under_0_1": 0.0461,
+        "sbstrec_economy_strain_0_1": 0.4927,
+        "sbprvpv_prevent_poverty_0_1": 0.6023,
+        "gincdif_reduce_income_diff_0_1": 0.7168,
+        "gvslvol_old_0_10": 8.1439,
+        "gvslvue_unemployed_0_10": 6.7443,
+        "gvcldcr_childcare_0_10": 7.843,
+        "deservingness_gap_old_minus_unemp_0_10": 1.3972,
+        "deservingness_gap_child_minus_unemp_0_10": 1.1029
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "sanction_ordinal_0_1": 0.4695,
+            "sanction_implied_cut_pct": 0.3953,
+            "severe_sanction_ge_half_rate": 0.4311,
+            "full_termination_rate": 0.2348
+          },
+          "age50s": {
+            "sanction_ordinal_0_1": 0.4596,
+            "sanction_implied_cut_pct": 0.3855,
+            "severe_sanction_ge_half_rate": 0.422,
+            "full_termination_rate": 0.225
+          },
+          "age20_25": {
+            "sanction_ordinal_0_1": 0.4898,
+            "sanction_implied_cut_pct": 0.4124,
+            "severe_sanction_ge_half_rate": 0.4578,
+            "full_termination_rate": 0.2424
+          },
+          "single_parent_3yo": {
+            "sanction_ordinal_0_1": 0.4164,
+            "sanction_implied_cut_pct": 0.3442,
+            "severe_sanction_ge_half_rate": 0.3697,
+            "full_termination_rate": 0.1913
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0511,
+          "country_clustered_df": 22,
+          "country_clustered_t": 6.7735,
+          "country_clustered_p": 8.317595981743723e-07,
+          "youth_minus_sp_cut_pct": 0.0682,
+          "youth_country_clustered_t": 9.5339,
+          "youth_country_clustered_p": 2.8562286711963818e-09
+        }
+      }
+    },
+    "population_weighted_anweight": {
+      "n_rows": 44387,
+      "n_valid_composite": 39146,
+      "control_blame_0_1": 0.5498,
+      "control_blame_se": 0.002,
+      "control_blame_4item_0_1": 0.5342,
+      "need_support_0_1": 0.7008,
+      "need_support_se": 0.0012,
+      "control_over_need_ratio": 0.7846,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5055,
+        "sblazy_benefits_make_lazy_0_1": 0.5014,
+        "bennent_overclaim_suspicion_0_1": 0.6324,
+        "lbenent_underclaim_awareness_0_1": 0.6037,
+        "over_minus_under_0_1": 0.029,
+        "sbstrec_economy_strain_0_1": 0.4832,
+        "sbprvpv_prevent_poverty_0_1": 0.5887,
+        "gincdif_reduce_income_diff_0_1": 0.7209,
+        "gvslvol_old_0_10": 8.1267,
+        "gvslvue_unemployed_0_10": 6.5808,
+        "gvcldcr_childcare_0_10": 7.732,
+        "deservingness_gap_old_minus_unemp_0_10": 1.5411,
+        "deservingness_gap_child_minus_unemp_0_10": 1.1529
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 10175,
+            "sanction_ordinal_0_1": 0.4547,
+            "sanction_ordinal_se": 0.0058,
+            "sanction_implied_cut_pct": 0.3797,
+            "sanction_implied_cut_se": 0.0058,
+            "severe_sanction_ge_half_rate": 0.4173,
+            "full_termination_rate": 0.2171,
+            "full_termination_se": 0.0063
+          },
+          "age50s": {
+            "n_valid": 9739,
+            "sanction_ordinal_0_1": 0.4426,
+            "sanction_ordinal_se": 0.006,
+            "sanction_implied_cut_pct": 0.3694,
+            "sanction_implied_cut_se": 0.006,
+            "severe_sanction_ge_half_rate": 0.4049,
+            "full_termination_rate": 0.2113,
+            "full_termination_se": 0.0065
+          },
+          "age20_25": {
+            "n_valid": 10066,
+            "sanction_ordinal_0_1": 0.4734,
+            "sanction_ordinal_se": 0.0059,
+            "sanction_implied_cut_pct": 0.3961,
+            "sanction_implied_cut_se": 0.0059,
+            "severe_sanction_ge_half_rate": 0.4412,
+            "full_termination_rate": 0.2265,
+            "full_termination_se": 0.0066
+          },
+          "single_parent_3yo": {
+            "n_valid": 9967,
+            "sanction_ordinal_0_1": 0.3911,
+            "sanction_ordinal_se": 0.0056,
+            "sanction_implied_cut_pct": 0.3175,
+            "sanction_implied_cut_se": 0.0054,
+            "severe_sanction_ge_half_rate": 0.3407,
+            "full_termination_rate": 0.1625,
+            "full_termination_se": 0.0056
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0622,
+          "generic_minus_sp_t": 7.8489,
+          "generic_minus_sp_p": 4.19595259828963e-15,
+          "youth_minus_sp_cut_pct": 0.0786,
+          "youth_minus_sp_t": 9.8273,
+          "youth_minus_sp_p": 8.588760666872864e-23
+        }
+      }
+    }
+  },
+  "by_regime": {
+    "Nordic": {
+      "countries": [
+        "FI",
+        "IS",
+        "NO",
+        "SE"
+      ],
+      "equal_country_mean": {
+        "n_countries": 4,
+        "control_blame_0_1": 0.4855,
+        "control_blame_4item_0_1": 0.4788,
+        "need_support_0_1": 0.7283,
+        "control_over_need_ratio": 0.6666,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.4045,
+          "sblazy_benefits_make_lazy_0_1": 0.4898,
+          "bennent_overclaim_suspicion_0_1": 0.5627,
+          "lbenent_underclaim_awareness_0_1": 0.5379,
+          "over_minus_under_0_1": 0.0248,
+          "sbstrec_economy_strain_0_1": 0.4492,
+          "sbprvpv_prevent_poverty_0_1": 0.6336,
+          "gincdif_reduce_income_diff_0_1": 0.699,
+          "gvslvol_old_0_10": 8.306,
+          "gvslvue_unemployed_0_10": 7.2448,
+          "gvcldcr_childcare_0_10": 8.0962,
+          "deservingness_gap_old_minus_unemp_0_10": 1.0634,
+          "deservingness_gap_child_minus_unemp_0_10": 0.8561
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "sanction_ordinal_0_1": 0.5021,
+              "sanction_implied_cut_pct": 0.4299,
+              "severe_sanction_ge_half_rate": 0.4481,
+              "full_termination_rate": 0.2795
+            },
+            "age50s": {
+              "sanction_ordinal_0_1": 0.4805,
+              "sanction_implied_cut_pct": 0.4063,
+              "severe_sanction_ge_half_rate": 0.4315,
+              "full_termination_rate": 0.2494
+            },
+            "age20_25": {
+              "sanction_ordinal_0_1": 0.5284,
+              "sanction_implied_cut_pct": 0.4536,
+              "severe_sanction_ge_half_rate": 0.4906,
+              "full_termination_rate": 0.2914
+            },
+            "single_parent_3yo": {
+              "sanction_ordinal_0_1": 0.4457,
+              "sanction_implied_cut_pct": 0.3724,
+              "severe_sanction_ge_half_rate": 0.3776,
+              "full_termination_rate": 0.2241
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0575,
+            "country_clustered_df": 3,
+            "country_clustered_t": 4.041,
+            "country_clustered_p": 0.027270076330518856,
+            "youth_minus_sp_cut_pct": 0.0812,
+            "youth_country_clustered_t": 6.2758,
+            "youth_country_clustered_p": 0.008168193982284614
+          }
+        }
+      },
+      "population_weighted": {
+        "n_rows": 5901,
+        "n_valid_composite": 5527,
+        "control_blame_0_1": 0.4836,
+        "control_blame_se": 0.0034,
+        "control_blame_4item_0_1": 0.4801,
+        "need_support_0_1": 0.7221,
+        "need_support_se": 0.0021,
+        "control_over_need_ratio": 0.6697,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.3958,
+          "sblazy_benefits_make_lazy_0_1": 0.5052,
+          "bennent_overclaim_suspicion_0_1": 0.5504,
+          "lbenent_underclaim_awareness_0_1": 0.5241,
+          "over_minus_under_0_1": 0.025,
+          "sbstrec_economy_strain_0_1": 0.4726,
+          "sbprvpv_prevent_poverty_0_1": 0.6539,
+          "gincdif_reduce_income_diff_0_1": 0.6811,
+          "gvslvol_old_0_10": 8.1181,
+          "gvslvue_unemployed_0_10": 7.1244,
+          "gvcldcr_childcare_0_10": 7.9779,
+          "deservingness_gap_old_minus_unemp_0_10": 0.9938,
+          "deservingness_gap_child_minus_unemp_0_10": 0.8514
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "n_valid": 1343,
+              "sanction_ordinal_0_1": 0.5031,
+              "sanction_ordinal_se": 0.0107,
+              "sanction_implied_cut_pct": 0.4294,
+              "sanction_implied_cut_se": 0.0112,
+              "severe_sanction_ge_half_rate": 0.4432,
+              "full_termination_rate": 0.2774,
+              "full_termination_se": 0.0129
+            },
+            "age50s": {
+              "n_valid": 1329,
+              "sanction_ordinal_0_1": 0.4999,
+              "sanction_ordinal_se": 0.0106,
+              "sanction_implied_cut_pct": 0.4222,
+              "sanction_implied_cut_se": 0.0112,
+              "severe_sanction_ge_half_rate": 0.4403,
+              "full_termination_rate": 0.2607,
+              "full_termination_se": 0.0128
+            },
+            "age20_25": {
+              "n_valid": 1390,
+              "sanction_ordinal_0_1": 0.5418,
+              "sanction_ordinal_se": 0.0099,
+              "sanction_implied_cut_pct": 0.4662,
+              "sanction_implied_cut_se": 0.0107,
+              "severe_sanction_ge_half_rate": 0.4958,
+              "full_termination_rate": 0.3051,
+              "full_termination_se": 0.0128
+            },
+            "single_parent_3yo": {
+              "n_valid": 1354,
+              "sanction_ordinal_0_1": 0.4583,
+              "sanction_ordinal_se": 0.0104,
+              "sanction_implied_cut_pct": 0.3843,
+              "sanction_implied_cut_se": 0.0108,
+              "severe_sanction_ge_half_rate": 0.3838,
+              "full_termination_rate": 0.2365,
+              "full_termination_se": 0.0123
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0451,
+            "generic_minus_sp_t": 2.8987,
+            "generic_minus_sp_p": 0.003747625653685859,
+            "youth_minus_sp_cut_pct": 0.0819,
+            "youth_minus_sp_t": 5.3871,
+            "youth_minus_sp_p": 7.160011835483304e-08
+          }
+        }
+      }
+    },
+    "Continental": {
+      "countries": [
+        "AT",
+        "BE",
+        "CH",
+        "DE",
+        "FR",
+        "NL"
+      ],
+      "equal_country_mean": {
+        "n_countries": 6,
+        "control_blame_0_1": 0.5496,
+        "control_blame_4item_0_1": 0.5446,
+        "need_support_0_1": 0.6956,
+        "control_over_need_ratio": 0.7901,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.4973,
+          "sblazy_benefits_make_lazy_0_1": 0.5257,
+          "bennent_overclaim_suspicion_0_1": 0.6223,
+          "lbenent_underclaim_awareness_0_1": 0.5535,
+          "over_minus_under_0_1": 0.0692,
+          "sbstrec_economy_strain_0_1": 0.4953,
+          "sbprvpv_prevent_poverty_0_1": 0.6705,
+          "gincdif_reduce_income_diff_0_1": 0.6933,
+          "gvslvol_old_0_10": 7.623,
+          "gvslvue_unemployed_0_10": 6.2984,
+          "gvcldcr_childcare_0_10": 7.3488,
+          "deservingness_gap_old_minus_unemp_0_10": 1.3239,
+          "deservingness_gap_child_minus_unemp_0_10": 1.0541
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "sanction_ordinal_0_1": 0.4224,
+              "sanction_implied_cut_pct": 0.3333,
+              "severe_sanction_ge_half_rate": 0.3659,
+              "full_termination_rate": 0.1443
+            },
+            "age50s": {
+              "sanction_ordinal_0_1": 0.4024,
+              "sanction_implied_cut_pct": 0.3131,
+              "severe_sanction_ge_half_rate": 0.3327,
+              "full_termination_rate": 0.1279
+            },
+            "age20_25": {
+              "sanction_ordinal_0_1": 0.4444,
+              "sanction_implied_cut_pct": 0.3521,
+              "severe_sanction_ge_half_rate": 0.3991,
+              "full_termination_rate": 0.152
+            },
+            "single_parent_3yo": {
+              "sanction_ordinal_0_1": 0.3759,
+              "sanction_implied_cut_pct": 0.2914,
+              "severe_sanction_ge_half_rate": 0.3002,
+              "full_termination_rate": 0.1194
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0419,
+            "country_clustered_df": 5,
+            "country_clustered_t": 4.5374,
+            "country_clustered_p": 0.0061833837513742985,
+            "youth_minus_sp_cut_pct": 0.0607,
+            "youth_country_clustered_t": 5.8388,
+            "youth_country_clustered_p": 0.002084764494786065
+          }
+        }
+      },
+      "population_weighted": {
+        "n_rows": 11904,
+        "n_valid_composite": 10904,
+        "control_blame_0_1": 0.567,
+        "control_blame_se": 0.0029,
+        "control_blame_4item_0_1": 0.5611,
+        "need_support_0_1": 0.7025,
+        "need_support_se": 0.0017,
+        "control_over_need_ratio": 0.8072,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.5151,
+          "sblazy_benefits_make_lazy_0_1": 0.5461,
+          "bennent_overclaim_suspicion_0_1": 0.6356,
+          "lbenent_underclaim_awareness_0_1": 0.5808,
+          "over_minus_under_0_1": 0.0557,
+          "sbstrec_economy_strain_0_1": 0.505,
+          "sbprvpv_prevent_poverty_0_1": 0.6614,
+          "gincdif_reduce_income_diff_0_1": 0.7083,
+          "gvslvol_old_0_10": 7.6694,
+          "gvslvue_unemployed_0_10": 6.167,
+          "gvcldcr_childcare_0_10": 7.7441,
+          "deservingness_gap_old_minus_unemp_0_10": 1.5031,
+          "deservingness_gap_child_minus_unemp_0_10": 1.5765
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "n_valid": 2888,
+              "sanction_ordinal_0_1": 0.3935,
+              "sanction_ordinal_se": 0.0072,
+              "sanction_implied_cut_pct": 0.3073,
+              "sanction_implied_cut_se": 0.0068,
+              "severe_sanction_ge_half_rate": 0.3309,
+              "full_termination_rate": 0.127,
+              "full_termination_se": 0.0068
+            },
+            "age50s": {
+              "n_valid": 2691,
+              "sanction_ordinal_0_1": 0.3797,
+              "sanction_ordinal_se": 0.007,
+              "sanction_implied_cut_pct": 0.2927,
+              "sanction_implied_cut_se": 0.0068,
+              "severe_sanction_ge_half_rate": 0.3034,
+              "full_termination_rate": 0.1151,
+              "full_termination_se": 0.0069
+            },
+            "age20_25": {
+              "n_valid": 2797,
+              "sanction_ordinal_0_1": 0.4183,
+              "sanction_ordinal_se": 0.0071,
+              "sanction_implied_cut_pct": 0.3291,
+              "sanction_implied_cut_se": 0.0069,
+              "severe_sanction_ge_half_rate": 0.371,
+              "full_termination_rate": 0.1368,
+              "full_termination_se": 0.0071
+            },
+            "single_parent_3yo": {
+              "n_valid": 2882,
+              "sanction_ordinal_0_1": 0.3296,
+              "sanction_ordinal_se": 0.0065,
+              "sanction_implied_cut_pct": 0.248,
+              "sanction_implied_cut_se": 0.006,
+              "severe_sanction_ge_half_rate": 0.2418,
+              "full_termination_rate": 0.0868,
+              "full_termination_se": 0.0057
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0593,
+            "generic_minus_sp_t": 6.539,
+            "generic_minus_sp_p": 6.192027265093278e-11,
+            "youth_minus_sp_cut_pct": 0.0811,
+            "youth_minus_sp_t": 8.8693,
+            "youth_minus_sp_p": 7.357477533274374e-19
+          }
+        }
+      }
+    },
+    "Liberal": {
+      "countries": [
+        "GB",
+        "IE"
+      ],
+      "equal_country_mean": {
+        "n_countries": 2,
+        "control_blame_0_1": 0.5921,
+        "control_blame_4item_0_1": 0.5756,
+        "need_support_0_1": 0.6728,
+        "control_over_need_ratio": 0.8801,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.4982,
+          "sblazy_benefits_make_lazy_0_1": 0.6209,
+          "bennent_overclaim_suspicion_0_1": 0.6524,
+          "lbenent_underclaim_awareness_0_1": 0.556,
+          "over_minus_under_0_1": 0.0976,
+          "sbstrec_economy_strain_0_1": 0.5791,
+          "sbprvpv_prevent_poverty_0_1": 0.6158,
+          "gincdif_reduce_income_diff_0_1": 0.6753,
+          "gvslvol_old_0_10": 7.8338,
+          "gvslvue_unemployed_0_10": 6.1845,
+          "gvcldcr_childcare_0_10": 7.0511,
+          "deservingness_gap_old_minus_unemp_0_10": 1.6509,
+          "deservingness_gap_child_minus_unemp_0_10": 0.872
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "sanction_ordinal_0_1": 0.4913,
+              "sanction_implied_cut_pct": 0.405,
+              "severe_sanction_ge_half_rate": 0.4223,
+              "full_termination_rate": 0.2266
+            },
+            "age50s": {
+              "sanction_ordinal_0_1": 0.458,
+              "sanction_implied_cut_pct": 0.3756,
+              "severe_sanction_ge_half_rate": 0.4124,
+              "full_termination_rate": 0.1985
+            },
+            "age20_25": {
+              "sanction_ordinal_0_1": 0.5224,
+              "sanction_implied_cut_pct": 0.4373,
+              "severe_sanction_ge_half_rate": 0.48,
+              "full_termination_rate": 0.2528
+            },
+            "single_parent_3yo": {
+              "sanction_ordinal_0_1": 0.4073,
+              "sanction_implied_cut_pct": 0.3246,
+              "severe_sanction_ge_half_rate": 0.337,
+              "full_termination_rate": 0.155
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0804,
+            "country_clustered_df": 1,
+            "country_clustered_t": null,
+            "country_clustered_p": null,
+            "youth_minus_sp_cut_pct": 0.1127,
+            "youth_country_clustered_t": null,
+            "youth_country_clustered_p": null
+          }
+        }
+      },
+      "population_weighted": {
+        "n_rows": 4716,
+        "n_valid_composite": 4241,
+        "control_blame_0_1": 0.5883,
+        "control_blame_se": 0.005,
+        "control_blame_4item_0_1": 0.5768,
+        "need_support_0_1": 0.6628,
+        "need_support_se": 0.0031,
+        "control_over_need_ratio": 0.8876,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.4948,
+          "sblazy_benefits_make_lazy_0_1": 0.6194,
+          "bennent_overclaim_suspicion_0_1": 0.6502,
+          "lbenent_underclaim_awareness_0_1": 0.5574,
+          "over_minus_under_0_1": 0.093,
+          "sbstrec_economy_strain_0_1": 0.5918,
+          "sbprvpv_prevent_poverty_0_1": 0.6033,
+          "gincdif_reduce_income_diff_0_1": 0.6709,
+          "gvslvol_old_0_10": 7.7929,
+          "gvslvue_unemployed_0_10": 5.8928,
+          "gvcldcr_childcare_0_10": 7.003,
+          "deservingness_gap_old_minus_unemp_0_10": 1.9033,
+          "deservingness_gap_child_minus_unemp_0_10": 1.1114
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "n_valid": 1120,
+              "sanction_ordinal_0_1": 0.5233,
+              "sanction_ordinal_se": 0.0143,
+              "sanction_implied_cut_pct": 0.4432,
+              "sanction_implied_cut_se": 0.0151,
+              "severe_sanction_ge_half_rate": 0.4645,
+              "full_termination_rate": 0.2759,
+              "full_termination_se": 0.0177
+            },
+            "age50s": {
+              "n_valid": 1062,
+              "sanction_ordinal_0_1": 0.4788,
+              "sanction_ordinal_se": 0.0154,
+              "sanction_implied_cut_pct": 0.4033,
+              "sanction_implied_cut_se": 0.0158,
+              "severe_sanction_ge_half_rate": 0.4373,
+              "full_termination_rate": 0.2411,
+              "full_termination_se": 0.0178
+            },
+            "age20_25": {
+              "n_valid": 1058,
+              "sanction_ordinal_0_1": 0.5477,
+              "sanction_ordinal_se": 0.0155,
+              "sanction_implied_cut_pct": 0.4689,
+              "sanction_implied_cut_se": 0.0164,
+              "severe_sanction_ge_half_rate": 0.5159,
+              "full_termination_rate": 0.2955,
+              "full_termination_se": 0.0194
+            },
+            "single_parent_3yo": {
+              "n_valid": 1086,
+              "sanction_ordinal_0_1": 0.4222,
+              "sanction_ordinal_se": 0.0139,
+              "sanction_implied_cut_pct": 0.3417,
+              "sanction_implied_cut_se": 0.0139,
+              "severe_sanction_ge_half_rate": 0.3518,
+              "full_termination_rate": 0.1774,
+              "full_termination_se": 0.0149
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.1015,
+            "generic_minus_sp_t": 4.9455,
+            "generic_minus_sp_p": 7.594270264772456e-07,
+            "youth_minus_sp_cut_pct": 0.1272,
+            "youth_minus_sp_t": 5.9168,
+            "youth_minus_sp_p": 3.2828322457205987e-09
+          }
+        }
+      }
+    },
+    "Southern": {
+      "countries": [
+        "ES",
+        "IT",
+        "PT"
+      ],
+      "equal_country_mean": {
+        "n_countries": 3,
+        "control_blame_0_1": 0.5595,
+        "control_blame_4item_0_1": 0.5491,
+        "need_support_0_1": 0.7469,
+        "control_over_need_ratio": 0.7491,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.4908,
+          "sblazy_benefits_make_lazy_0_1": 0.5102,
+          "bennent_overclaim_suspicion_0_1": 0.6691,
+          "lbenent_underclaim_awareness_0_1": 0.6573,
+          "over_minus_under_0_1": 0.0121,
+          "sbstrec_economy_strain_0_1": 0.5432,
+          "sbprvpv_prevent_poverty_0_1": 0.5856,
+          "gincdif_reduce_income_diff_0_1": 0.7794,
+          "gvslvol_old_0_10": 8.5446,
+          "gvslvue_unemployed_0_10": 7.5383,
+          "gvcldcr_childcare_0_10": 8.2553,
+          "deservingness_gap_old_minus_unemp_0_10": 1.003,
+          "deservingness_gap_child_minus_unemp_0_10": 0.7292
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "sanction_ordinal_0_1": 0.5793,
+              "sanction_implied_cut_pct": 0.5216,
+              "severe_sanction_ge_half_rate": 0.5699,
+              "full_termination_rate": 0.3901
+            },
+            "age50s": {
+              "sanction_ordinal_0_1": 0.6187,
+              "sanction_implied_cut_pct": 0.5626,
+              "severe_sanction_ge_half_rate": 0.6238,
+              "full_termination_rate": 0.4298
+            },
+            "age20_25": {
+              "sanction_ordinal_0_1": 0.5878,
+              "sanction_implied_cut_pct": 0.5255,
+              "severe_sanction_ge_half_rate": 0.5782,
+              "full_termination_rate": 0.3834
+            },
+            "single_parent_3yo": {
+              "sanction_ordinal_0_1": 0.5516,
+              "sanction_implied_cut_pct": 0.4905,
+              "severe_sanction_ge_half_rate": 0.5502,
+              "full_termination_rate": 0.3484
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0311,
+            "country_clustered_df": 2,
+            "country_clustered_t": 1.4744,
+            "country_clustered_p": 0.2783239003456444,
+            "youth_minus_sp_cut_pct": 0.035,
+            "youth_country_clustered_t": 1.2211,
+            "youth_country_clustered_p": 0.34645736008271677
+          }
+        }
+      },
+      "population_weighted": {
+        "n_rows": 5854,
+        "n_valid_composite": 4883,
+        "control_blame_0_1": 0.5455,
+        "control_blame_se": 0.003,
+        "control_blame_4item_0_1": 0.5298,
+        "need_support_0_1": 0.7439,
+        "need_support_se": 0.0019,
+        "control_over_need_ratio": 0.7334,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.4633,
+          "sblazy_benefits_make_lazy_0_1": 0.4647,
+          "bennent_overclaim_suspicion_0_1": 0.6953,
+          "lbenent_underclaim_awareness_0_1": 0.6602,
+          "over_minus_under_0_1": 0.0358,
+          "sbstrec_economy_strain_0_1": 0.518,
+          "sbprvpv_prevent_poverty_0_1": 0.5847,
+          "gincdif_reduce_income_diff_0_1": 0.7709,
+          "gvslvol_old_0_10": 8.5075,
+          "gvslvue_unemployed_0_10": 7.6647,
+          "gvcldcr_childcare_0_10": 8.1253,
+          "deservingness_gap_old_minus_unemp_0_10": 0.8379,
+          "deservingness_gap_child_minus_unemp_0_10": 0.4725
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "n_valid": 1247,
+              "sanction_ordinal_0_1": 0.6203,
+              "sanction_ordinal_se": 0.0097,
+              "sanction_implied_cut_pct": 0.5619,
+              "sanction_implied_cut_se": 0.0103,
+              "severe_sanction_ge_half_rate": 0.6216,
+              "full_termination_rate": 0.4252,
+              "full_termination_se": 0.0126
+            },
+            "age50s": {
+              "n_valid": 1235,
+              "sanction_ordinal_0_1": 0.6339,
+              "sanction_ordinal_se": 0.0096,
+              "sanction_implied_cut_pct": 0.5749,
+              "sanction_implied_cut_se": 0.0103,
+              "severe_sanction_ge_half_rate": 0.6443,
+              "full_termination_rate": 0.4339,
+              "full_termination_se": 0.0127
+            },
+            "age20_25": {
+              "n_valid": 1261,
+              "sanction_ordinal_0_1": 0.6334,
+              "sanction_ordinal_se": 0.0092,
+              "sanction_implied_cut_pct": 0.5705,
+              "sanction_implied_cut_se": 0.0099,
+              "severe_sanction_ge_half_rate": 0.6363,
+              "full_termination_rate": 0.4227,
+              "full_termination_se": 0.0123
+            },
+            "single_parent_3yo": {
+              "n_valid": 1265,
+              "sanction_ordinal_0_1": 0.576,
+              "sanction_ordinal_se": 0.0096,
+              "sanction_implied_cut_pct": 0.5114,
+              "sanction_implied_cut_se": 0.01,
+              "severe_sanction_ge_half_rate": 0.5829,
+              "full_termination_rate": 0.3584,
+              "full_termination_se": 0.0118
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0505,
+            "generic_minus_sp_t": 3.5177,
+            "generic_minus_sp_p": 0.00043524945124852083,
+            "youth_minus_sp_cut_pct": 0.0591,
+            "youth_minus_sp_t": 4.1999,
+            "youth_minus_sp_p": 2.669762238355234e-05
+          }
+        }
+      }
+    },
+    "Post-Communist": {
+      "countries": [
+        "CZ",
+        "EE",
+        "HU",
+        "LT",
+        "PL",
+        "RU",
+        "SI"
+      ],
+      "equal_country_mean": {
+        "n_countries": 7,
+        "control_blame_0_1": 0.58,
+        "control_blame_4item_0_1": 0.5546,
+        "need_support_0_1": 0.6975,
+        "control_over_need_ratio": 0.8315,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.5663,
+          "sblazy_benefits_make_lazy_0_1": 0.5295,
+          "bennent_overclaim_suspicion_0_1": 0.6364,
+          "lbenent_underclaim_awareness_0_1": 0.5871,
+          "over_minus_under_0_1": 0.0478,
+          "sbstrec_economy_strain_0_1": 0.4814,
+          "sbprvpv_prevent_poverty_0_1": 0.5329,
+          "gincdif_reduce_income_diff_0_1": 0.7281,
+          "gvslvol_old_0_10": 8.2688,
+          "gvslvue_unemployed_0_10": 6.5468,
+          "gvcldcr_childcare_0_10": 8.1119,
+          "deservingness_gap_old_minus_unemp_0_10": 1.7157,
+          "deservingness_gap_child_minus_unemp_0_10": 1.5591
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "sanction_ordinal_0_1": 0.4554,
+              "sanction_implied_cut_pct": 0.3885,
+              "severe_sanction_ge_half_rate": 0.4381,
+              "full_termination_rate": 0.2381
+            },
+            "age50s": {
+              "sanction_ordinal_0_1": 0.4431,
+              "sanction_implied_cut_pct": 0.376,
+              "severe_sanction_ge_half_rate": 0.419,
+              "full_termination_rate": 0.2276
+            },
+            "age20_25": {
+              "sanction_ordinal_0_1": 0.4694,
+              "sanction_implied_cut_pct": 0.3981,
+              "severe_sanction_ge_half_rate": 0.4466,
+              "full_termination_rate": 0.2394
+            },
+            "single_parent_3yo": {
+              "sanction_ordinal_0_1": 0.3891,
+              "sanction_implied_cut_pct": 0.3251,
+              "severe_sanction_ge_half_rate": 0.3642,
+              "full_termination_rate": 0.1842
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0634,
+            "country_clustered_df": 6,
+            "country_clustered_t": 3.73,
+            "country_clustered_p": 0.009736486240346098,
+            "youth_minus_sp_cut_pct": 0.073,
+            "youth_country_clustered_t": 6.1911,
+            "youth_country_clustered_p": 0.0008176843593553949
+          }
+        }
+      },
+      "population_weighted": {
+        "n_rows": 13455,
+        "n_valid_composite": 11548,
+        "control_blame_0_1": 0.5278,
+        "control_blame_se": 0.0046,
+        "control_blame_4item_0_1": 0.4995,
+        "need_support_0_1": 0.6843,
+        "need_support_se": 0.003,
+        "control_over_need_ratio": 0.7713,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.5352,
+          "sblazy_benefits_make_lazy_0_1": 0.4405,
+          "bennent_overclaim_suspicion_0_1": 0.5939,
+          "lbenent_underclaim_awareness_0_1": 0.615,
+          "over_minus_under_0_1": -0.022,
+          "sbstrec_economy_strain_0_1": 0.409,
+          "sbprvpv_prevent_poverty_0_1": 0.5088,
+          "gincdif_reduce_income_diff_0_1": 0.7242,
+          "gvslvol_old_0_10": 8.4112,
+          "gvslvue_unemployed_0_10": 6.4885,
+          "gvcldcr_childcare_0_10": 7.6949,
+          "deservingness_gap_old_minus_unemp_0_10": 1.9114,
+          "deservingness_gap_child_minus_unemp_0_10": 1.1976
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "n_valid": 3024,
+              "sanction_ordinal_0_1": 0.4029,
+              "sanction_ordinal_se": 0.0137,
+              "sanction_implied_cut_pct": 0.3321,
+              "sanction_implied_cut_se": 0.0132,
+              "severe_sanction_ge_half_rate": 0.3807,
+              "full_termination_rate": 0.1741,
+              "full_termination_se": 0.0134
+            },
+            "age50s": {
+              "n_valid": 2848,
+              "sanction_ordinal_0_1": 0.3806,
+              "sanction_ordinal_se": 0.0148,
+              "sanction_implied_cut_pct": 0.315,
+              "sanction_implied_cut_se": 0.0142,
+              "severe_sanction_ge_half_rate": 0.3581,
+              "full_termination_rate": 0.1694,
+              "full_termination_se": 0.0143
+            },
+            "age20_25": {
+              "n_valid": 2996,
+              "sanction_ordinal_0_1": 0.4078,
+              "sanction_ordinal_se": 0.0141,
+              "sanction_implied_cut_pct": 0.3342,
+              "sanction_implied_cut_se": 0.0137,
+              "severe_sanction_ge_half_rate": 0.3722,
+              "full_termination_rate": 0.1742,
+              "full_termination_se": 0.0142
+            },
+            "single_parent_3yo": {
+              "n_valid": 2779,
+              "sanction_ordinal_0_1": 0.3279,
+              "sanction_ordinal_se": 0.014,
+              "sanction_implied_cut_pct": 0.2605,
+              "sanction_implied_cut_se": 0.0129,
+              "severe_sanction_ge_half_rate": 0.2958,
+              "full_termination_rate": 0.114,
+              "full_termination_se": 0.0122
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": 0.0716,
+            "generic_minus_sp_t": 3.8793,
+            "generic_minus_sp_p": 0.00010473649537668673,
+            "youth_minus_sp_cut_pct": 0.0737,
+            "youth_minus_sp_t": 3.9166,
+            "youth_minus_sp_p": 8.982234057233567e-05
+          }
+        }
+      }
+    },
+    "Israel (Mixed)": {
+      "countries": [
+        "IL"
+      ],
+      "equal_country_mean": {
+        "n_countries": 1,
+        "control_blame_0_1": 0.5505,
+        "control_blame_4item_0_1": 0.5227,
+        "need_support_0_1": 0.7444,
+        "control_over_need_ratio": 0.7395,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.5109,
+          "sblazy_benefits_make_lazy_0_1": 0.4731,
+          "bennent_overclaim_suspicion_0_1": 0.6445,
+          "lbenent_underclaim_awareness_0_1": 0.6594,
+          "over_minus_under_0_1": -0.0198,
+          "sbstrec_economy_strain_0_1": 0.4048,
+          "sbprvpv_prevent_poverty_0_1": 0.5755,
+          "gincdif_reduce_income_diff_0_1": 0.744,
+          "gvslvol_old_0_10": 9.164,
+          "gvslvue_unemployed_0_10": 7.5381,
+          "gvcldcr_childcare_0_10": 8.26,
+          "deservingness_gap_old_minus_unemp_0_10": 1.6193,
+          "deservingness_gap_child_minus_unemp_0_10": 0.7726
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "sanction_ordinal_0_1": 0.3467,
+              "sanction_implied_cut_pct": 0.2767,
+              "severe_sanction_ge_half_rate": 0.3074,
+              "full_termination_rate": 0.1266
+            },
+            "age50s": {
+              "sanction_ordinal_0_1": 0.361,
+              "sanction_implied_cut_pct": 0.2912,
+              "severe_sanction_ge_half_rate": 0.3554,
+              "full_termination_rate": 0.1302
+            },
+            "age20_25": {
+              "sanction_ordinal_0_1": 0.3922,
+              "sanction_implied_cut_pct": 0.3203,
+              "severe_sanction_ge_half_rate": 0.3516,
+              "full_termination_rate": 0.166
+            },
+            "single_parent_3yo": {
+              "sanction_ordinal_0_1": 0.3458,
+              "sanction_implied_cut_pct": 0.2818,
+              "severe_sanction_ge_half_rate": 0.3172,
+              "full_termination_rate": 0.1419
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": -0.0051,
+            "country_clustered_df": 0,
+            "country_clustered_t": null,
+            "country_clustered_p": null,
+            "youth_minus_sp_cut_pct": 0.0385,
+            "youth_country_clustered_t": null,
+            "youth_country_clustered_p": null
+          }
+        }
+      },
+      "population_weighted": {
+        "n_rows": 2557,
+        "n_valid_composite": 2043,
+        "control_blame_0_1": 0.5505,
+        "control_blame_se": 0.0044,
+        "control_blame_4item_0_1": 0.5227,
+        "need_support_0_1": 0.7444,
+        "need_support_se": 0.0031,
+        "control_over_need_ratio": 0.7396,
+        "items": {
+          "uentrjb_unemployed_not_trying_0_1": 0.5109,
+          "sblazy_benefits_make_lazy_0_1": 0.4731,
+          "bennent_overclaim_suspicion_0_1": 0.6445,
+          "lbenent_underclaim_awareness_0_1": 0.6594,
+          "over_minus_under_0_1": -0.0198,
+          "sbstrec_economy_strain_0_1": 0.4048,
+          "sbprvpv_prevent_poverty_0_1": 0.5755,
+          "gincdif_reduce_income_diff_0_1": 0.744,
+          "gvslvol_old_0_10": 9.164,
+          "gvslvue_unemployed_0_10": 7.5381,
+          "gvcldcr_childcare_0_10": 8.26,
+          "deservingness_gap_old_minus_unemp_0_10": 1.6193,
+          "deservingness_gap_child_minus_unemp_0_10": 0.7726
+        },
+        "vignette_sanction_experiment": {
+          "arms": {
+            "generic": {
+              "n_valid": 553,
+              "sanction_ordinal_0_1": 0.3467,
+              "sanction_ordinal_se": 0.014,
+              "sanction_implied_cut_pct": 0.2767,
+              "sanction_implied_cut_se": 0.0132,
+              "severe_sanction_ge_half_rate": 0.3074,
+              "full_termination_rate": 0.1266,
+              "full_termination_se": 0.0131
+            },
+            "age50s": {
+              "n_valid": 574,
+              "sanction_ordinal_0_1": 0.361,
+              "sanction_ordinal_se": 0.0146,
+              "sanction_implied_cut_pct": 0.2912,
+              "sanction_implied_cut_se": 0.0136,
+              "severe_sanction_ge_half_rate": 0.3554,
+              "full_termination_rate": 0.1302,
+              "full_termination_se": 0.0131
+            },
+            "age20_25": {
+              "n_valid": 564,
+              "sanction_ordinal_0_1": 0.3922,
+              "sanction_ordinal_se": 0.0142,
+              "sanction_implied_cut_pct": 0.3203,
+              "sanction_implied_cut_se": 0.0137,
+              "severe_sanction_ge_half_rate": 0.3516,
+              "full_termination_rate": 0.166,
+              "full_termination_se": 0.0141
+            },
+            "single_parent_3yo": {
+              "n_valid": 601,
+              "sanction_ordinal_0_1": 0.3458,
+              "sanction_ordinal_se": 0.0146,
+              "sanction_implied_cut_pct": 0.2818,
+              "sanction_implied_cut_se": 0.0138,
+              "severe_sanction_ge_half_rate": 0.3172,
+              "full_termination_rate": 0.1419,
+              "full_termination_se": 0.0133
+            }
+          },
+          "single_parent_need_cushion": {
+            "generic_minus_sp_cut_pct": -0.0051,
+            "generic_minus_sp_t": -0.2671,
+            "generic_minus_sp_p": 0.7894204277914095,
+            "youth_minus_sp_cut_pct": 0.0385,
+            "youth_minus_sp_t": 1.9799,
+            "youth_minus_sp_p": 0.0477163514377975
+          }
+        }
+      }
+    }
+  },
+  "by_country": {
+    "PL": {
+      "n_rows": 1694,
+      "n_valid_composite": 1487,
+      "control_blame_0_1": 0.6731,
+      "control_blame_se": 0.0046,
+      "control_blame_4item_0_1": 0.649,
+      "need_support_0_1": 0.6925,
+      "need_support_se": 0.0035,
+      "control_over_need_ratio": 0.972,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.6723,
+        "sblazy_benefits_make_lazy_0_1": 0.6377,
+        "bennent_overclaim_suspicion_0_1": 0.7062,
+        "lbenent_underclaim_awareness_0_1": 0.6274,
+        "over_minus_under_0_1": 0.0788,
+        "sbstrec_economy_strain_0_1": 0.4957,
+        "sbprvpv_prevent_poverty_0_1": 0.574,
+        "gincdif_reduce_income_diff_0_1": 0.7071,
+        "gvslvol_old_0_10": 8.1526,
+        "gvslvue_unemployed_0_10": 6.0152,
+        "gvcldcr_childcare_0_10": 8.1143,
+        "deservingness_gap_old_minus_unemp_0_10": 2.1226,
+        "deservingness_gap_child_minus_unemp_0_10": 2.0942
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 417,
+            "sanction_ordinal_0_1": 0.6392,
+            "sanction_ordinal_se": 0.015,
+            "sanction_implied_cut_pct": 0.5754,
+            "sanction_implied_cut_se": 0.0158,
+            "severe_sanction_ge_half_rate": 0.6696,
+            "full_termination_rate": 0.4162,
+            "full_termination_se": 0.0193
+          },
+          "age50s": {
+            "n_valid": 360,
+            "sanction_ordinal_0_1": 0.5941,
+            "sanction_ordinal_se": 0.0166,
+            "sanction_implied_cut_pct": 0.5246,
+            "sanction_implied_cut_se": 0.0173,
+            "severe_sanction_ge_half_rate": 0.6007,
+            "full_termination_rate": 0.3605,
+            "full_termination_se": 0.0203
+          },
+          "age20_25": {
+            "n_valid": 333,
+            "sanction_ordinal_0_1": 0.6225,
+            "sanction_ordinal_se": 0.017,
+            "sanction_implied_cut_pct": 0.5558,
+            "sanction_implied_cut_se": 0.018,
+            "severe_sanction_ge_half_rate": 0.6403,
+            "full_termination_rate": 0.3944,
+            "full_termination_se": 0.0219
+          },
+          "single_parent_3yo": {
+            "n_valid": 324,
+            "sanction_ordinal_0_1": 0.5048,
+            "sanction_ordinal_se": 0.0183,
+            "sanction_implied_cut_pct": 0.4392,
+            "sanction_implied_cut_se": 0.0182,
+            "severe_sanction_ge_half_rate": 0.5128,
+            "full_termination_rate": 0.2835,
+            "full_termination_se": 0.0198
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.1362,
+          "generic_minus_sp_t": 5.6511,
+          "generic_minus_sp_p": 1.5941340473201765e-08,
+          "youth_minus_sp_cut_pct": 0.1166,
+          "youth_minus_sp_t": 4.5551,
+          "youth_minus_sp_p": 5.235952939405665e-06
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "CZ": {
+      "n_rows": 2269,
+      "n_valid_composite": 2033,
+      "control_blame_0_1": 0.6327,
+      "control_blame_se": 0.0054,
+      "control_blame_4item_0_1": 0.6064,
+      "need_support_0_1": 0.6606,
+      "need_support_se": 0.0036,
+      "control_over_need_ratio": 0.9578,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5901,
+        "sblazy_benefits_make_lazy_0_1": 0.5874,
+        "bennent_overclaim_suspicion_0_1": 0.7045,
+        "lbenent_underclaim_awareness_0_1": 0.4926,
+        "over_minus_under_0_1": 0.21,
+        "sbstrec_economy_strain_0_1": 0.5493,
+        "sbprvpv_prevent_poverty_0_1": 0.5932,
+        "gincdif_reduce_income_diff_0_1": 0.5368,
+        "gvslvol_old_0_10": 8.2074,
+        "gvslvue_unemployed_0_10": 6.4926,
+        "gvcldcr_childcare_0_10": 7.9897,
+        "deservingness_gap_old_minus_unemp_0_10": 1.7018,
+        "deservingness_gap_child_minus_unemp_0_10": 1.4926
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 491,
+            "sanction_ordinal_0_1": 0.4354,
+            "sanction_ordinal_se": 0.0152,
+            "sanction_implied_cut_pct": 0.3528,
+            "sanction_implied_cut_se": 0.0151,
+            "severe_sanction_ge_half_rate": 0.3986,
+            "full_termination_rate": 0.1722,
+            "full_termination_se": 0.0161
+          },
+          "age50s": {
+            "n_valid": 510,
+            "sanction_ordinal_0_1": 0.4017,
+            "sanction_ordinal_se": 0.0145,
+            "sanction_implied_cut_pct": 0.3204,
+            "sanction_implied_cut_se": 0.0142,
+            "severe_sanction_ge_half_rate": 0.3491,
+            "full_termination_rate": 0.1481,
+            "full_termination_se": 0.0149
+          },
+          "age20_25": {
+            "n_valid": 520,
+            "sanction_ordinal_0_1": 0.4723,
+            "sanction_ordinal_se": 0.0146,
+            "sanction_implied_cut_pct": 0.3854,
+            "sanction_implied_cut_se": 0.0148,
+            "severe_sanction_ge_half_rate": 0.4507,
+            "full_termination_rate": 0.1899,
+            "full_termination_se": 0.0167
+          },
+          "single_parent_3yo": {
+            "n_valid": 458,
+            "sanction_ordinal_0_1": 0.3948,
+            "sanction_ordinal_se": 0.0165,
+            "sanction_implied_cut_pct": 0.3218,
+            "sanction_implied_cut_se": 0.016,
+            "severe_sanction_ge_half_rate": 0.3673,
+            "full_termination_rate": 0.1605,
+            "full_termination_se": 0.0163
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.031,
+          "generic_minus_sp_t": 1.4091,
+          "generic_minus_sp_p": 0.15881259238340686,
+          "youth_minus_sp_cut_pct": 0.0636,
+          "youth_minus_sp_t": 2.918,
+          "youth_minus_sp_p": 0.0035223320581349972
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "GB": {
+      "n_rows": 1959,
+      "n_valid_composite": 1854,
+      "control_blame_0_1": 0.5878,
+      "control_blame_se": 0.0053,
+      "control_blame_4item_0_1": 0.577,
+      "need_support_0_1": 0.6614,
+      "need_support_se": 0.0033,
+      "control_over_need_ratio": 0.8887,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.4943,
+        "sblazy_benefits_make_lazy_0_1": 0.6191,
+        "bennent_overclaim_suspicion_0_1": 0.6499,
+        "lbenent_underclaim_awareness_0_1": 0.5576,
+        "over_minus_under_0_1": 0.0924,
+        "sbstrec_economy_strain_0_1": 0.5936,
+        "sbprvpv_prevent_poverty_0_1": 0.6014,
+        "gincdif_reduce_income_diff_0_1": 0.6703,
+        "gvslvol_old_0_10": 7.7869,
+        "gvslvue_unemployed_0_10": 5.8498,
+        "gvcldcr_childcare_0_10": 6.9959,
+        "deservingness_gap_old_minus_unemp_0_10": 1.9405,
+        "deservingness_gap_child_minus_unemp_0_10": 1.1464
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 469,
+            "sanction_ordinal_0_1": 0.5278,
+            "sanction_ordinal_se": 0.0153,
+            "sanction_implied_cut_pct": 0.4486,
+            "sanction_implied_cut_se": 0.0162,
+            "severe_sanction_ge_half_rate": 0.4705,
+            "full_termination_rate": 0.2828,
+            "full_termination_se": 0.0189
+          },
+          "age50s": {
+            "n_valid": 473,
+            "sanction_ordinal_0_1": 0.4815,
+            "sanction_ordinal_se": 0.0164,
+            "sanction_implied_cut_pct": 0.4069,
+            "sanction_implied_cut_se": 0.0169,
+            "severe_sanction_ge_half_rate": 0.4405,
+            "full_termination_rate": 0.2466,
+            "full_termination_se": 0.019
+          },
+          "age20_25": {
+            "n_valid": 428,
+            "sanction_ordinal_0_1": 0.5517,
+            "sanction_ordinal_se": 0.0166,
+            "sanction_implied_cut_pct": 0.4738,
+            "sanction_implied_cut_se": 0.0176,
+            "severe_sanction_ge_half_rate": 0.5215,
+            "full_termination_rate": 0.3022,
+            "full_termination_se": 0.0209
+          },
+          "single_parent_3yo": {
+            "n_valid": 467,
+            "sanction_ordinal_0_1": 0.4243,
+            "sanction_ordinal_se": 0.0148,
+            "sanction_implied_cut_pct": 0.3442,
+            "sanction_implied_cut_se": 0.0149,
+            "severe_sanction_ge_half_rate": 0.3539,
+            "full_termination_rate": 0.1806,
+            "full_termination_se": 0.016
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.1044,
+          "generic_minus_sp_t": 4.7433,
+          "generic_minus_sp_p": 2.1031641697080035e-06,
+          "youth_minus_sp_cut_pct": 0.1296,
+          "youth_minus_sp_t": 5.6201,
+          "youth_minus_sp_p": 1.9086065704925516e-08
+        }
+      },
+      "regime": "Liberal"
+    },
+    "IE": {
+      "n_rows": 2757,
+      "n_valid_composite": 2387,
+      "control_blame_0_1": 0.5964,
+      "control_blame_se": 0.0049,
+      "control_blame_4item_0_1": 0.5742,
+      "need_support_0_1": 0.6843,
+      "need_support_se": 0.0028,
+      "control_over_need_ratio": 0.8715,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5021,
+        "sblazy_benefits_make_lazy_0_1": 0.6226,
+        "bennent_overclaim_suspicion_0_1": 0.655,
+        "lbenent_underclaim_awareness_0_1": 0.5545,
+        "over_minus_under_0_1": 0.1028,
+        "sbstrec_economy_strain_0_1": 0.5646,
+        "sbprvpv_prevent_poverty_0_1": 0.6302,
+        "gincdif_reduce_income_diff_0_1": 0.6803,
+        "gvslvol_old_0_10": 7.8807,
+        "gvslvue_unemployed_0_10": 6.5193,
+        "gvcldcr_childcare_0_10": 7.1063,
+        "deservingness_gap_old_minus_unemp_0_10": 1.3614,
+        "deservingness_gap_child_minus_unemp_0_10": 0.5976
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 651,
+            "sanction_ordinal_0_1": 0.4548,
+            "sanction_ordinal_se": 0.0118,
+            "sanction_implied_cut_pct": 0.3614,
+            "sanction_implied_cut_se": 0.0121,
+            "severe_sanction_ge_half_rate": 0.374,
+            "full_termination_rate": 0.1703,
+            "full_termination_se": 0.0137
+          },
+          "age50s": {
+            "n_valid": 589,
+            "sanction_ordinal_0_1": 0.4346,
+            "sanction_ordinal_se": 0.0129,
+            "sanction_implied_cut_pct": 0.3443,
+            "sanction_implied_cut_se": 0.0127,
+            "severe_sanction_ge_half_rate": 0.3843,
+            "full_termination_rate": 0.1503,
+            "full_termination_se": 0.0135
+          },
+          "age20_25": {
+            "n_valid": 630,
+            "sanction_ordinal_0_1": 0.4931,
+            "sanction_ordinal_se": 0.0129,
+            "sanction_implied_cut_pct": 0.4007,
+            "sanction_implied_cut_se": 0.0133,
+            "severe_sanction_ge_half_rate": 0.4385,
+            "full_termination_rate": 0.2033,
+            "full_termination_se": 0.0153
+          },
+          "single_parent_3yo": {
+            "n_valid": 619,
+            "sanction_ordinal_0_1": 0.3904,
+            "sanction_ordinal_se": 0.0119,
+            "sanction_implied_cut_pct": 0.3051,
+            "sanction_implied_cut_se": 0.0114,
+            "severe_sanction_ge_half_rate": 0.3201,
+            "full_termination_rate": 0.1294,
+            "full_termination_se": 0.0114
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0563,
+          "generic_minus_sp_t": 3.3866,
+          "generic_minus_sp_p": 0.0007076640892816568,
+          "youth_minus_sp_cut_pct": 0.0956,
+          "youth_minus_sp_t": 5.4575,
+          "youth_minus_sp_p": 4.828481165010443e-08
+        }
+      },
+      "regime": "Liberal"
+    },
+    "HU": {
+      "n_rows": 1614,
+      "n_valid_composite": 1406,
+      "control_blame_0_1": 0.5967,
+      "control_blame_se": 0.0055,
+      "control_blame_4item_0_1": 0.558,
+      "need_support_0_1": 0.6854,
+      "need_support_se": 0.0034,
+      "control_over_need_ratio": 0.8706,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5621,
+        "sblazy_benefits_make_lazy_0_1": 0.5444,
+        "bennent_overclaim_suspicion_0_1": 0.6678,
+        "lbenent_underclaim_awareness_0_1": 0.6163,
+        "over_minus_under_0_1": 0.0466,
+        "sbstrec_economy_strain_0_1": 0.5247,
+        "sbprvpv_prevent_poverty_0_1": 0.4777,
+        "gincdif_reduce_income_diff_0_1": 0.8219,
+        "gvslvol_old_0_10": 7.767,
+        "gvslvue_unemployed_0_10": 6.1516,
+        "gvcldcr_childcare_0_10": 7.7127,
+        "deservingness_gap_old_minus_unemp_0_10": 1.6109,
+        "deservingness_gap_child_minus_unemp_0_10": 1.5492
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 358,
+            "sanction_ordinal_0_1": 0.4303,
+            "sanction_ordinal_se": 0.0186,
+            "sanction_implied_cut_pct": 0.3669,
+            "sanction_implied_cut_se": 0.0186,
+            "severe_sanction_ge_half_rate": 0.3966,
+            "full_termination_rate": 0.2304,
+            "full_termination_se": 0.02
+          },
+          "age50s": {
+            "n_valid": 317,
+            "sanction_ordinal_0_1": 0.4457,
+            "sanction_ordinal_se": 0.0203,
+            "sanction_implied_cut_pct": 0.3848,
+            "sanction_implied_cut_se": 0.0206,
+            "severe_sanction_ge_half_rate": 0.4063,
+            "full_termination_rate": 0.2558,
+            "full_termination_se": 0.0225
+          },
+          "age20_25": {
+            "n_valid": 342,
+            "sanction_ordinal_0_1": 0.4551,
+            "sanction_ordinal_se": 0.0201,
+            "sanction_implied_cut_pct": 0.3927,
+            "sanction_implied_cut_se": 0.0203,
+            "severe_sanction_ge_half_rate": 0.4437,
+            "full_termination_rate": 0.2509,
+            "full_termination_se": 0.0222
+          },
+          "single_parent_3yo": {
+            "n_valid": 335,
+            "sanction_ordinal_0_1": 0.4096,
+            "sanction_ordinal_se": 0.0197,
+            "sanction_implied_cut_pct": 0.3513,
+            "sanction_implied_cut_se": 0.0197,
+            "severe_sanction_ge_half_rate": 0.3797,
+            "full_termination_rate": 0.2253,
+            "full_termination_se": 0.0211
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0156,
+          "generic_minus_sp_t": 0.5758,
+          "generic_minus_sp_p": 0.5647592318115979,
+          "youth_minus_sp_cut_pct": 0.0414,
+          "youth_minus_sp_t": 1.4635,
+          "youth_minus_sp_p": 0.14331792760390802
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "FR": {
+      "n_rows": 2070,
+      "n_valid_composite": 1957,
+      "control_blame_0_1": 0.5978,
+      "control_blame_se": 0.0064,
+      "control_blame_4item_0_1": 0.5914,
+      "need_support_0_1": 0.705,
+      "need_support_se": 0.0035,
+      "control_over_need_ratio": 0.848,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5308,
+        "sblazy_benefits_make_lazy_0_1": 0.5779,
+        "bennent_overclaim_suspicion_0_1": 0.6819,
+        "lbenent_underclaim_awareness_0_1": 0.612,
+        "over_minus_under_0_1": 0.0734,
+        "sbstrec_economy_strain_0_1": 0.5775,
+        "sbprvpv_prevent_poverty_0_1": 0.6546,
+        "gincdif_reduce_income_diff_0_1": 0.734,
+        "gvslvol_old_0_10": 7.8589,
+        "gvslvue_unemployed_0_10": 6.2057,
+        "gvcldcr_childcare_0_10": 7.4061,
+        "deservingness_gap_old_minus_unemp_0_10": 1.6546,
+        "deservingness_gap_child_minus_unemp_0_10": 1.1956
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 512,
+            "sanction_ordinal_0_1": 0.3903,
+            "sanction_ordinal_se": 0.0151,
+            "sanction_implied_cut_pct": 0.3119,
+            "sanction_implied_cut_se": 0.0144,
+            "severe_sanction_ge_half_rate": 0.3353,
+            "full_termination_rate": 0.1472,
+            "full_termination_se": 0.0143
+          },
+          "age50s": {
+            "n_valid": 482,
+            "sanction_ordinal_0_1": 0.3923,
+            "sanction_ordinal_se": 0.0148,
+            "sanction_implied_cut_pct": 0.3114,
+            "sanction_implied_cut_se": 0.0145,
+            "severe_sanction_ge_half_rate": 0.327,
+            "full_termination_rate": 0.1442,
+            "full_termination_se": 0.0154
+          },
+          "age20_25": {
+            "n_valid": 469,
+            "sanction_ordinal_0_1": 0.4126,
+            "sanction_ordinal_se": 0.0152,
+            "sanction_implied_cut_pct": 0.329,
+            "sanction_implied_cut_se": 0.0144,
+            "severe_sanction_ge_half_rate": 0.3919,
+            "full_termination_rate": 0.1407,
+            "full_termination_se": 0.0143
+          },
+          "single_parent_3yo": {
+            "n_valid": 478,
+            "sanction_ordinal_0_1": 0.3156,
+            "sanction_ordinal_se": 0.0137,
+            "sanction_implied_cut_pct": 0.2387,
+            "sanction_implied_cut_se": 0.0126,
+            "severe_sanction_ge_half_rate": 0.2338,
+            "full_termination_rate": 0.0864,
+            "full_termination_se": 0.0116
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0732,
+          "generic_minus_sp_t": 3.8256,
+          "generic_minus_sp_p": 0.00013045491915531602,
+          "youth_minus_sp_cut_pct": 0.0903,
+          "youth_minus_sp_t": 4.7193,
+          "youth_minus_sp_p": 2.366773406532872e-06
+        }
+      },
+      "regime": "Continental"
+    },
+    "PT": {
+      "n_rows": 1270,
+      "n_valid_composite": 1200,
+      "control_blame_0_1": 0.6127,
+      "control_blame_se": 0.0073,
+      "control_blame_4item_0_1": 0.6148,
+      "need_support_0_1": 0.7523,
+      "need_support_se": 0.0043,
+      "control_over_need_ratio": 0.8144,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5865,
+        "sblazy_benefits_make_lazy_0_1": 0.6357,
+        "bennent_overclaim_suspicion_0_1": 0.6186,
+        "lbenent_underclaim_awareness_0_1": 0.6528,
+        "over_minus_under_0_1": -0.0339,
+        "sbstrec_economy_strain_0_1": 0.6119,
+        "sbprvpv_prevent_poverty_0_1": 0.5809,
+        "gincdif_reduce_income_diff_0_1": 0.7982,
+        "gvslvol_old_0_10": 8.6326,
+        "gvslvue_unemployed_0_10": 7.1843,
+        "gvcldcr_childcare_0_10": 8.6386,
+        "deservingness_gap_old_minus_unemp_0_10": 1.4488,
+        "deservingness_gap_child_minus_unemp_0_10": 1.4702
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 270,
+            "sanction_ordinal_0_1": 0.4906,
+            "sanction_ordinal_se": 0.0251,
+            "sanction_implied_cut_pct": 0.432,
+            "sanction_implied_cut_se": 0.0255,
+            "severe_sanction_ge_half_rate": 0.4609,
+            "full_termination_rate": 0.3051,
+            "full_termination_se": 0.0274
+          },
+          "age50s": {
+            "n_valid": 331,
+            "sanction_ordinal_0_1": 0.5873,
+            "sanction_ordinal_se": 0.0211,
+            "sanction_implied_cut_pct": 0.5375,
+            "sanction_implied_cut_se": 0.0223,
+            "severe_sanction_ge_half_rate": 0.5903,
+            "full_termination_rate": 0.4202,
+            "full_termination_se": 0.0266
+          },
+          "age20_25": {
+            "n_valid": 273,
+            "sanction_ordinal_0_1": 0.4858,
+            "sanction_ordinal_se": 0.0229,
+            "sanction_implied_cut_pct": 0.4232,
+            "sanction_implied_cut_se": 0.0236,
+            "severe_sanction_ge_half_rate": 0.4559,
+            "full_termination_rate": 0.2872,
+            "full_termination_se": 0.0266
+          },
+          "single_parent_3yo": {
+            "n_valid": 288,
+            "sanction_ordinal_0_1": 0.4959,
+            "sanction_ordinal_se": 0.0244,
+            "sanction_implied_cut_pct": 0.4429,
+            "sanction_implied_cut_se": 0.0251,
+            "severe_sanction_ge_half_rate": 0.4762,
+            "full_termination_rate": 0.3258,
+            "full_termination_se": 0.0282
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": -0.0109,
+          "generic_minus_sp_t": -0.3046,
+          "generic_minus_sp_p": 0.7606454365941037,
+          "youth_minus_sp_cut_pct": -0.0197,
+          "youth_minus_sp_t": -0.5718,
+          "youth_minus_sp_p": 0.5674555112810418
+        }
+      },
+      "regime": "Southern"
+    },
+    "SI": {
+      "n_rows": 1307,
+      "n_valid_composite": 1163,
+      "control_blame_0_1": 0.5963,
+      "control_blame_se": 0.0058,
+      "control_blame_4item_0_1": 0.5818,
+      "need_support_0_1": 0.7329,
+      "need_support_se": 0.0037,
+      "control_over_need_ratio": 0.8136,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.541,
+        "sblazy_benefits_make_lazy_0_1": 0.5828,
+        "bennent_overclaim_suspicion_0_1": 0.6613,
+        "lbenent_underclaim_awareness_0_1": 0.6044,
+        "over_minus_under_0_1": 0.0632,
+        "sbstrec_economy_strain_0_1": 0.5246,
+        "sbprvpv_prevent_poverty_0_1": 0.5848,
+        "gincdif_reduce_income_diff_0_1": 0.7945,
+        "gvslvol_old_0_10": 8.1443,
+        "gvslvue_unemployed_0_10": 6.8295,
+        "gvcldcr_childcare_0_10": 8.295,
+        "deservingness_gap_old_minus_unemp_0_10": 1.3108,
+        "deservingness_gap_child_minus_unemp_0_10": 1.4601
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 302,
+            "sanction_ordinal_0_1": 0.6441,
+            "sanction_ordinal_se": 0.0172,
+            "sanction_implied_cut_pct": 0.5815,
+            "sanction_implied_cut_se": 0.0185,
+            "severe_sanction_ge_half_rate": 0.6598,
+            "full_termination_rate": 0.4301,
+            "full_termination_se": 0.023
+          },
+          "age50s": {
+            "n_valid": 284,
+            "sanction_ordinal_0_1": 0.6416,
+            "sanction_ordinal_se": 0.0166,
+            "sanction_implied_cut_pct": 0.5666,
+            "sanction_implied_cut_se": 0.0183,
+            "severe_sanction_ge_half_rate": 0.6468,
+            "full_termination_rate": 0.3899,
+            "full_termination_se": 0.0234
+          },
+          "age20_25": {
+            "n_valid": 296,
+            "sanction_ordinal_0_1": 0.6456,
+            "sanction_ordinal_se": 0.0169,
+            "sanction_implied_cut_pct": 0.576,
+            "sanction_implied_cut_se": 0.0188,
+            "severe_sanction_ge_half_rate": 0.6307,
+            "full_termination_rate": 0.4187,
+            "full_termination_se": 0.0242
+          },
+          "single_parent_3yo": {
+            "n_valid": 290,
+            "sanction_ordinal_0_1": 0.5728,
+            "sanction_ordinal_se": 0.017,
+            "sanction_implied_cut_pct": 0.4976,
+            "sanction_implied_cut_se": 0.0184,
+            "severe_sanction_ge_half_rate": 0.5457,
+            "full_termination_rate": 0.3312,
+            "full_termination_se": 0.0224
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0839,
+          "generic_minus_sp_t": 3.2155,
+          "generic_minus_sp_p": 0.0013021586967962842,
+          "youth_minus_sp_cut_pct": 0.0784,
+          "youth_minus_sp_t": 2.9803,
+          "youth_minus_sp_p": 0.0028794664694810107
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "BE": {
+      "n_rows": 1766,
+      "n_valid_composite": 1691,
+      "control_blame_0_1": 0.5659,
+      "control_blame_se": 0.0051,
+      "control_blame_4item_0_1": 0.5522,
+      "need_support_0_1": 0.7067,
+      "need_support_se": 0.0029,
+      "control_over_need_ratio": 0.8007,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5302,
+        "sblazy_benefits_make_lazy_0_1": 0.5218,
+        "bennent_overclaim_suspicion_0_1": 0.6374,
+        "lbenent_underclaim_awareness_0_1": 0.5679,
+        "over_minus_under_0_1": 0.0691,
+        "sbstrec_economy_strain_0_1": 0.5022,
+        "sbprvpv_prevent_poverty_0_1": 0.666,
+        "gincdif_reduce_income_diff_0_1": 0.7116,
+        "gvslvol_old_0_10": 7.8385,
+        "gvslvue_unemployed_0_10": 6.3051,
+        "gvcldcr_childcare_0_10": 7.5818,
+        "deservingness_gap_old_minus_unemp_0_10": 1.5333,
+        "deservingness_gap_child_minus_unemp_0_10": 1.2769
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 449,
+            "sanction_ordinal_0_1": 0.4228,
+            "sanction_ordinal_se": 0.013,
+            "sanction_implied_cut_pct": 0.3377,
+            "sanction_implied_cut_se": 0.013,
+            "severe_sanction_ge_half_rate": 0.341,
+            "full_termination_rate": 0.1665,
+            "full_termination_se": 0.014
+          },
+          "age50s": {
+            "n_valid": 407,
+            "sanction_ordinal_0_1": 0.3925,
+            "sanction_ordinal_se": 0.0134,
+            "sanction_implied_cut_pct": 0.3076,
+            "sanction_implied_cut_se": 0.013,
+            "severe_sanction_ge_half_rate": 0.3218,
+            "full_termination_rate": 0.1331,
+            "full_termination_se": 0.0133
+          },
+          "age20_25": {
+            "n_valid": 446,
+            "sanction_ordinal_0_1": 0.4418,
+            "sanction_ordinal_se": 0.0136,
+            "sanction_implied_cut_pct": 0.3593,
+            "sanction_implied_cut_se": 0.0136,
+            "severe_sanction_ge_half_rate": 0.3895,
+            "full_termination_rate": 0.1842,
+            "full_termination_se": 0.0145
+          },
+          "single_parent_3yo": {
+            "n_valid": 428,
+            "sanction_ordinal_0_1": 0.3845,
+            "sanction_ordinal_se": 0.0126,
+            "sanction_implied_cut_pct": 0.2997,
+            "sanction_implied_cut_se": 0.0123,
+            "severe_sanction_ge_half_rate": 0.2921,
+            "full_termination_rate": 0.1326,
+            "full_termination_se": 0.013
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.038,
+          "generic_minus_sp_t": 2.1233,
+          "generic_minus_sp_p": 0.03372849669345873,
+          "youth_minus_sp_cut_pct": 0.0596,
+          "youth_minus_sp_t": 3.2502,
+          "youth_minus_sp_p": 0.0011530861577643352
+        }
+      },
+      "regime": "Continental"
+    },
+    "LT": {
+      "n_rows": 2122,
+      "n_valid_composite": 1697,
+      "control_blame_0_1": 0.5843,
+      "control_blame_se": 0.0057,
+      "control_blame_4item_0_1": 0.5635,
+      "need_support_0_1": 0.7353,
+      "need_support_se": 0.0031,
+      "control_over_need_ratio": 0.7947,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5876,
+        "sblazy_benefits_make_lazy_0_1": 0.5493,
+        "bennent_overclaim_suspicion_0_1": 0.6099,
+        "lbenent_underclaim_awareness_0_1": 0.5843,
+        "over_minus_under_0_1": 0.0169,
+        "sbstrec_economy_strain_0_1": 0.4825,
+        "sbprvpv_prevent_poverty_0_1": 0.4778,
+        "gincdif_reduce_income_diff_0_1": 0.8136,
+        "gvslvol_old_0_10": 8.722,
+        "gvslvue_unemployed_0_10": 7.167,
+        "gvcldcr_childcare_0_10": 8.7778,
+        "deservingness_gap_old_minus_unemp_0_10": 1.558,
+        "deservingness_gap_child_minus_unemp_0_10": 1.6043
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 459,
+            "sanction_ordinal_0_1": 0.3705,
+            "sanction_ordinal_se": 0.0179,
+            "sanction_implied_cut_pct": 0.3055,
+            "sanction_implied_cut_se": 0.0173,
+            "severe_sanction_ge_half_rate": 0.3346,
+            "full_termination_rate": 0.1659,
+            "full_termination_se": 0.0175
+          },
+          "age50s": {
+            "n_valid": 429,
+            "sanction_ordinal_0_1": 0.3639,
+            "sanction_ordinal_se": 0.0186,
+            "sanction_implied_cut_pct": 0.302,
+            "sanction_implied_cut_se": 0.0182,
+            "severe_sanction_ge_half_rate": 0.3171,
+            "full_termination_rate": 0.1731,
+            "full_termination_se": 0.0186
+          },
+          "age20_25": {
+            "n_valid": 453,
+            "sanction_ordinal_0_1": 0.3875,
+            "sanction_ordinal_se": 0.0163,
+            "sanction_implied_cut_pct": 0.3122,
+            "sanction_implied_cut_se": 0.016,
+            "severe_sanction_ge_half_rate": 0.3171,
+            "full_termination_rate": 0.1599,
+            "full_termination_se": 0.0166
+          },
+          "single_parent_3yo": {
+            "n_valid": 455,
+            "sanction_ordinal_0_1": 0.2577,
+            "sanction_ordinal_se": 0.0161,
+            "sanction_implied_cut_pct": 0.2063,
+            "sanction_implied_cut_se": 0.0146,
+            "severe_sanction_ge_half_rate": 0.225,
+            "full_termination_rate": 0.0973,
+            "full_termination_se": 0.0129
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0992,
+          "generic_minus_sp_t": 4.3821,
+          "generic_minus_sp_p": 1.1752101789117693e-05,
+          "youth_minus_sp_cut_pct": 0.1059,
+          "youth_minus_sp_t": 4.8892,
+          "youth_minus_sp_p": 1.0126009203176253e-06
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "DE": {
+      "n_rows": 2852,
+      "n_valid_composite": 2661,
+      "control_blame_0_1": 0.5602,
+      "control_blame_se": 0.0044,
+      "control_blame_4item_0_1": 0.5539,
+      "need_support_0_1": 0.71,
+      "need_support_se": 0.0026,
+      "control_over_need_ratio": 0.789,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5224,
+        "sblazy_benefits_make_lazy_0_1": 0.5394,
+        "bennent_overclaim_suspicion_0_1": 0.6151,
+        "lbenent_underclaim_awareness_0_1": 0.5847,
+        "over_minus_under_0_1": 0.0284,
+        "sbstrec_economy_strain_0_1": 0.4647,
+        "sbprvpv_prevent_poverty_0_1": 0.6589,
+        "gincdif_reduce_income_diff_0_1": 0.7086,
+        "gvslvol_old_0_10": 7.5834,
+        "gvslvue_unemployed_0_10": 6.0231,
+        "gvcldcr_childcare_0_10": 8.4378,
+        "deservingness_gap_old_minus_unemp_0_10": 1.5622,
+        "deservingness_gap_child_minus_unemp_0_10": 2.4152
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 692,
+            "sanction_ordinal_0_1": 0.367,
+            "sanction_ordinal_se": 0.0104,
+            "sanction_implied_cut_pct": 0.2772,
+            "sanction_implied_cut_se": 0.0097,
+            "severe_sanction_ge_half_rate": 0.2931,
+            "full_termination_rate": 0.0922,
+            "full_termination_se": 0.0091
+          },
+          "age50s": {
+            "n_valid": 647,
+            "sanction_ordinal_0_1": 0.3454,
+            "sanction_ordinal_se": 0.0103,
+            "sanction_implied_cut_pct": 0.2558,
+            "sanction_implied_cut_se": 0.0095,
+            "severe_sanction_ge_half_rate": 0.2559,
+            "full_termination_rate": 0.0766,
+            "full_termination_se": 0.0088
+          },
+          "age20_25": {
+            "n_valid": 668,
+            "sanction_ordinal_0_1": 0.3969,
+            "sanction_ordinal_se": 0.0111,
+            "sanction_implied_cut_pct": 0.3062,
+            "sanction_implied_cut_se": 0.0107,
+            "severe_sanction_ge_half_rate": 0.3323,
+            "full_termination_rate": 0.116,
+            "full_termination_se": 0.0109
+          },
+          "single_parent_3yo": {
+            "n_valid": 722,
+            "sanction_ordinal_0_1": 0.2975,
+            "sanction_ordinal_se": 0.009,
+            "sanction_implied_cut_pct": 0.2153,
+            "sanction_implied_cut_se": 0.0079,
+            "severe_sanction_ge_half_rate": 0.1986,
+            "full_termination_rate": 0.0565,
+            "full_termination_se": 0.0069
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0619,
+          "generic_minus_sp_t": 4.948,
+          "generic_minus_sp_p": 7.49632940659691e-07,
+          "youth_minus_sp_cut_pct": 0.0909,
+          "youth_minus_sp_t": 6.8344,
+          "youth_minus_sp_p": 8.235281128136358e-12
+        }
+      },
+      "regime": "Continental"
+    },
+    "NL": {
+      "n_rows": 1681,
+      "n_valid_composite": 1507,
+      "control_blame_0_1": 0.5166,
+      "control_blame_se": 0.0055,
+      "control_blame_4item_0_1": 0.5163,
+      "need_support_0_1": 0.6555,
+      "need_support_se": 0.0032,
+      "control_over_need_ratio": 0.7881,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.4435,
+        "sblazy_benefits_make_lazy_0_1": 0.5266,
+        "bennent_overclaim_suspicion_0_1": 0.58,
+        "lbenent_underclaim_awareness_0_1": 0.4741,
+        "over_minus_under_0_1": 0.1053,
+        "sbstrec_economy_strain_0_1": 0.4397,
+        "sbprvpv_prevent_poverty_0_1": 0.6728,
+        "gincdif_reduce_income_diff_0_1": 0.6216,
+        "gvslvol_old_0_10": 7.3845,
+        "gvslvue_unemployed_0_10": 6.348,
+        "gvcldcr_childcare_0_10": 6.1253,
+        "deservingness_gap_old_minus_unemp_0_10": 1.0334,
+        "deservingness_gap_child_minus_unemp_0_10": -0.2205
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 391,
+            "sanction_ordinal_0_1": 0.4774,
+            "sanction_ordinal_se": 0.0159,
+            "sanction_implied_cut_pct": 0.3842,
+            "sanction_implied_cut_se": 0.0162,
+            "severe_sanction_ge_half_rate": 0.4329,
+            "full_termination_rate": 0.1816,
+            "full_termination_se": 0.0179
+          },
+          "age50s": {
+            "n_valid": 409,
+            "sanction_ordinal_0_1": 0.4532,
+            "sanction_ordinal_se": 0.014,
+            "sanction_implied_cut_pct": 0.3605,
+            "sanction_implied_cut_se": 0.0145,
+            "severe_sanction_ge_half_rate": 0.378,
+            "full_termination_rate": 0.1693,
+            "full_termination_se": 0.0163
+          },
+          "age20_25": {
+            "n_valid": 394,
+            "sanction_ordinal_0_1": 0.4789,
+            "sanction_ordinal_se": 0.0143,
+            "sanction_implied_cut_pct": 0.3836,
+            "sanction_implied_cut_se": 0.0149,
+            "severe_sanction_ge_half_rate": 0.4065,
+            "full_termination_rate": 0.1854,
+            "full_termination_se": 0.0169
+          },
+          "single_parent_3yo": {
+            "n_valid": 413,
+            "sanction_ordinal_0_1": 0.4297,
+            "sanction_ordinal_se": 0.0146,
+            "sanction_implied_cut_pct": 0.3431,
+            "sanction_implied_cut_se": 0.0149,
+            "severe_sanction_ge_half_rate": 0.3434,
+            "full_termination_rate": 0.1699,
+            "full_termination_se": 0.0165
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0411,
+          "generic_minus_sp_t": 1.8673,
+          "generic_minus_sp_p": 0.061857758402150124,
+          "youth_minus_sp_cut_pct": 0.0405,
+          "youth_minus_sp_t": 1.922,
+          "youth_minus_sp_p": 0.054605549686832885
+        }
+      },
+      "regime": "Continental"
+    },
+    "IT": {
+      "n_rows": 2626,
+      "n_valid_composite": 2129,
+      "control_blame_0_1": 0.5661,
+      "control_blame_se": 0.0037,
+      "control_blame_4item_0_1": 0.5403,
+      "need_support_0_1": 0.7338,
+      "need_support_se": 0.0027,
+      "control_over_need_ratio": 0.7715,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5002,
+        "sblazy_benefits_make_lazy_0_1": 0.4442,
+        "bennent_overclaim_suspicion_0_1": 0.7449,
+        "lbenent_underclaim_awareness_0_1": 0.6671,
+        "over_minus_under_0_1": 0.076,
+        "sbstrec_economy_strain_0_1": 0.5031,
+        "sbprvpv_prevent_poverty_0_1": 0.5631,
+        "gincdif_reduce_income_diff_0_1": 0.757,
+        "gvslvol_old_0_10": 8.4618,
+        "gvslvue_unemployed_0_10": 7.6871,
+        "gvcldcr_childcare_0_10": 8.1437,
+        "deservingness_gap_old_minus_unemp_0_10": 0.7683,
+        "deservingness_gap_child_minus_unemp_0_10": 0.4725
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 555,
+            "sanction_ordinal_0_1": 0.6947,
+            "sanction_ordinal_se": 0.0119,
+            "sanction_implied_cut_pct": 0.6285,
+            "sanction_implied_cut_se": 0.0134,
+            "severe_sanction_ge_half_rate": 0.7236,
+            "full_termination_rate": 0.4643,
+            "full_termination_se": 0.0182
+          },
+          "age50s": {
+            "n_valid": 521,
+            "sanction_ordinal_0_1": 0.6733,
+            "sanction_ordinal_se": 0.0131,
+            "sanction_implied_cut_pct": 0.6081,
+            "sanction_implied_cut_se": 0.0143,
+            "severe_sanction_ge_half_rate": 0.7147,
+            "full_termination_rate": 0.4422,
+            "full_termination_se": 0.0185
+          },
+          "age20_25": {
+            "n_valid": 572,
+            "sanction_ordinal_0_1": 0.6949,
+            "sanction_ordinal_se": 0.0118,
+            "sanction_implied_cut_pct": 0.6274,
+            "sanction_implied_cut_se": 0.0132,
+            "severe_sanction_ge_half_rate": 0.7302,
+            "full_termination_rate": 0.4581,
+            "full_termination_se": 0.0177
+          },
+          "single_parent_3yo": {
+            "n_valid": 529,
+            "sanction_ordinal_0_1": 0.655,
+            "sanction_ordinal_se": 0.0124,
+            "sanction_implied_cut_pct": 0.5799,
+            "sanction_implied_cut_se": 0.0136,
+            "severe_sanction_ge_half_rate": 0.6926,
+            "full_termination_rate": 0.3923,
+            "full_termination_se": 0.0179
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0486,
+          "generic_minus_sp_t": 2.5455,
+          "generic_minus_sp_p": 0.010911680775768226,
+          "youth_minus_sp_cut_pct": 0.0475,
+          "youth_minus_sp_t": 2.5063,
+          "youth_minus_sp_p": 0.012201720921684586
+        }
+      },
+      "regime": "Southern"
+    },
+    "CH": {
+      "n_rows": 1525,
+      "n_valid_composite": 1305,
+      "control_blame_0_1": 0.5024,
+      "control_blame_se": 0.0053,
+      "control_blame_4item_0_1": 0.5092,
+      "need_support_0_1": 0.6608,
+      "need_support_se": 0.0035,
+      "control_over_need_ratio": 0.7603,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.4395,
+        "sblazy_benefits_make_lazy_0_1": 0.4922,
+        "bennent_overclaim_suspicion_0_1": 0.5787,
+        "lbenent_underclaim_awareness_0_1": 0.5254,
+        "over_minus_under_0_1": 0.0583,
+        "sbstrec_economy_strain_0_1": 0.5146,
+        "sbprvpv_prevent_poverty_0_1": 0.6685,
+        "gincdif_reduce_income_diff_0_1": 0.6557,
+        "gvslvol_old_0_10": 7.0593,
+        "gvslvue_unemployed_0_10": 6.1568,
+        "gvcldcr_childcare_0_10": 6.6272,
+        "deservingness_gap_old_minus_unemp_0_10": 0.8969,
+        "deservingness_gap_child_minus_unemp_0_10": 0.4871
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 370,
+            "sanction_ordinal_0_1": 0.4706,
+            "sanction_ordinal_se": 0.0134,
+            "sanction_implied_cut_pct": 0.3737,
+            "sanction_implied_cut_se": 0.0134,
+            "severe_sanction_ge_half_rate": 0.4318,
+            "full_termination_rate": 0.1606,
+            "full_termination_se": 0.0145
+          },
+          "age50s": {
+            "n_valid": 337,
+            "sanction_ordinal_0_1": 0.4566,
+            "sanction_ordinal_se": 0.0133,
+            "sanction_implied_cut_pct": 0.3551,
+            "sanction_implied_cut_se": 0.0135,
+            "severe_sanction_ge_half_rate": 0.3939,
+            "full_termination_rate": 0.1391,
+            "full_termination_se": 0.0148
+          },
+          "age20_25": {
+            "n_valid": 324,
+            "sanction_ordinal_0_1": 0.4949,
+            "sanction_ordinal_se": 0.0133,
+            "sanction_implied_cut_pct": 0.3903,
+            "sanction_implied_cut_se": 0.0138,
+            "severe_sanction_ge_half_rate": 0.4596,
+            "full_termination_rate": 0.1582,
+            "full_termination_se": 0.0161
+          },
+          "single_parent_3yo": {
+            "n_valid": 365,
+            "sanction_ordinal_0_1": 0.4524,
+            "sanction_ordinal_se": 0.0141,
+            "sanction_implied_cut_pct": 0.3613,
+            "sanction_implied_cut_se": 0.0142,
+            "severe_sanction_ge_half_rate": 0.3964,
+            "full_termination_rate": 0.1673,
+            "full_termination_se": 0.0156
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0124,
+          "generic_minus_sp_t": 0.6351,
+          "generic_minus_sp_p": 0.5253602153709036,
+          "youth_minus_sp_cut_pct": 0.029,
+          "youth_minus_sp_t": 1.4646,
+          "youth_minus_sp_p": 0.1430377938462575
+        }
+      },
+      "regime": "Continental"
+    },
+    "AT": {
+      "n_rows": 2010,
+      "n_valid_composite": 1783,
+      "control_blame_0_1": 0.5548,
+      "control_blame_se": 0.0065,
+      "control_blame_4item_0_1": 0.5446,
+      "need_support_0_1": 0.7354,
+      "need_support_se": 0.0043,
+      "control_over_need_ratio": 0.7543,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5176,
+        "sblazy_benefits_make_lazy_0_1": 0.4963,
+        "bennent_overclaim_suspicion_0_1": 0.641,
+        "lbenent_underclaim_awareness_0_1": 0.5568,
+        "over_minus_under_0_1": 0.0805,
+        "sbstrec_economy_strain_0_1": 0.4733,
+        "sbprvpv_prevent_poverty_0_1": 0.7023,
+        "gincdif_reduce_income_diff_0_1": 0.7285,
+        "gvslvol_old_0_10": 8.0135,
+        "gvslvue_unemployed_0_10": 6.7517,
+        "gvcldcr_childcare_0_10": 7.9145,
+        "deservingness_gap_old_minus_unemp_0_10": 1.2627,
+        "deservingness_gap_child_minus_unemp_0_10": 1.1704
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 474,
+            "sanction_ordinal_0_1": 0.4062,
+            "sanction_ordinal_se": 0.0154,
+            "sanction_implied_cut_pct": 0.3151,
+            "sanction_implied_cut_se": 0.0147,
+            "severe_sanction_ge_half_rate": 0.3612,
+            "full_termination_rate": 0.1175,
+            "full_termination_se": 0.0146
+          },
+          "age50s": {
+            "n_valid": 409,
+            "sanction_ordinal_0_1": 0.3742,
+            "sanction_ordinal_se": 0.0173,
+            "sanction_implied_cut_pct": 0.288,
+            "sanction_implied_cut_se": 0.0162,
+            "severe_sanction_ge_half_rate": 0.3195,
+            "full_termination_rate": 0.1052,
+            "full_termination_se": 0.0156
+          },
+          "age20_25": {
+            "n_valid": 496,
+            "sanction_ordinal_0_1": 0.4412,
+            "sanction_ordinal_se": 0.0154,
+            "sanction_implied_cut_pct": 0.3444,
+            "sanction_implied_cut_se": 0.0148,
+            "severe_sanction_ge_half_rate": 0.4149,
+            "full_termination_rate": 0.1272,
+            "full_termination_se": 0.0148
+          },
+          "single_parent_3yo": {
+            "n_valid": 476,
+            "sanction_ordinal_0_1": 0.3759,
+            "sanction_ordinal_se": 0.0157,
+            "sanction_implied_cut_pct": 0.2903,
+            "sanction_implied_cut_se": 0.0145,
+            "severe_sanction_ge_half_rate": 0.3367,
+            "full_termination_rate": 0.1038,
+            "full_termination_se": 0.0133
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0248,
+          "generic_minus_sp_t": 1.2011,
+          "generic_minus_sp_p": 0.22971834129488333,
+          "youth_minus_sp_cut_pct": 0.0541,
+          "youth_minus_sp_t": 2.6111,
+          "youth_minus_sp_p": 0.009025407834256106
+        }
+      },
+      "regime": "Continental"
+    },
+    "IL": {
+      "n_rows": 2557,
+      "n_valid_composite": 2043,
+      "control_blame_0_1": 0.5505,
+      "control_blame_se": 0.0044,
+      "control_blame_4item_0_1": 0.5227,
+      "need_support_0_1": 0.7444,
+      "need_support_se": 0.0031,
+      "control_over_need_ratio": 0.7396,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5109,
+        "sblazy_benefits_make_lazy_0_1": 0.4731,
+        "bennent_overclaim_suspicion_0_1": 0.6445,
+        "lbenent_underclaim_awareness_0_1": 0.6594,
+        "over_minus_under_0_1": -0.0198,
+        "sbstrec_economy_strain_0_1": 0.4048,
+        "sbprvpv_prevent_poverty_0_1": 0.5755,
+        "gincdif_reduce_income_diff_0_1": 0.744,
+        "gvslvol_old_0_10": 9.164,
+        "gvslvue_unemployed_0_10": 7.5381,
+        "gvcldcr_childcare_0_10": 8.26,
+        "deservingness_gap_old_minus_unemp_0_10": 1.6193,
+        "deservingness_gap_child_minus_unemp_0_10": 0.7726
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 553,
+            "sanction_ordinal_0_1": 0.3467,
+            "sanction_ordinal_se": 0.014,
+            "sanction_implied_cut_pct": 0.2767,
+            "sanction_implied_cut_se": 0.0132,
+            "severe_sanction_ge_half_rate": 0.3074,
+            "full_termination_rate": 0.1266,
+            "full_termination_se": 0.0131
+          },
+          "age50s": {
+            "n_valid": 574,
+            "sanction_ordinal_0_1": 0.361,
+            "sanction_ordinal_se": 0.0146,
+            "sanction_implied_cut_pct": 0.2912,
+            "sanction_implied_cut_se": 0.0136,
+            "severe_sanction_ge_half_rate": 0.3554,
+            "full_termination_rate": 0.1302,
+            "full_termination_se": 0.0131
+          },
+          "age20_25": {
+            "n_valid": 564,
+            "sanction_ordinal_0_1": 0.3922,
+            "sanction_ordinal_se": 0.0142,
+            "sanction_implied_cut_pct": 0.3203,
+            "sanction_implied_cut_se": 0.0137,
+            "severe_sanction_ge_half_rate": 0.3516,
+            "full_termination_rate": 0.166,
+            "full_termination_se": 0.0141
+          },
+          "single_parent_3yo": {
+            "n_valid": 601,
+            "sanction_ordinal_0_1": 0.3458,
+            "sanction_ordinal_se": 0.0146,
+            "sanction_implied_cut_pct": 0.2818,
+            "sanction_implied_cut_se": 0.0138,
+            "severe_sanction_ge_half_rate": 0.3172,
+            "full_termination_rate": 0.1419,
+            "full_termination_se": 0.0133
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": -0.0051,
+          "generic_minus_sp_t": -0.2671,
+          "generic_minus_sp_p": 0.7894204277914095,
+          "youth_minus_sp_cut_pct": 0.0385,
+          "youth_minus_sp_t": 1.9799,
+          "youth_minus_sp_p": 0.0477163514377975
+        }
+      },
+      "regime": "Israel (Mixed)"
+    },
+    "EE": {
+      "n_rows": 2019,
+      "n_valid_composite": 1853,
+      "control_blame_0_1": 0.5077,
+      "control_blame_se": 0.0042,
+      "control_blame_4item_0_1": 0.483,
+      "need_support_0_1": 0.6939,
+      "need_support_se": 0.0028,
+      "control_over_need_ratio": 0.7318,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.5206,
+        "sblazy_benefits_make_lazy_0_1": 0.4395,
+        "bennent_overclaim_suspicion_0_1": 0.5591,
+        "lbenent_underclaim_awareness_0_1": 0.5632,
+        "over_minus_under_0_1": -0.0062,
+        "sbstrec_economy_strain_0_1": 0.43,
+        "sbprvpv_prevent_poverty_0_1": 0.5374,
+        "gincdif_reduce_income_diff_0_1": 0.6895,
+        "gvslvol_old_0_10": 8.35,
+        "gvslvue_unemployed_0_10": 6.5528,
+        "gvcldcr_childcare_0_10": 8.3737,
+        "deservingness_gap_old_minus_unemp_0_10": 1.797,
+        "deservingness_gap_child_minus_unemp_0_10": 1.822
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 468,
+            "sanction_ordinal_0_1": 0.3421,
+            "sanction_ordinal_se": 0.0139,
+            "sanction_implied_cut_pct": 0.284,
+            "sanction_implied_cut_se": 0.0132,
+            "severe_sanction_ge_half_rate": 0.3177,
+            "full_termination_rate": 0.1564,
+            "full_termination_se": 0.0129
+          },
+          "age50s": {
+            "n_valid": 467,
+            "sanction_ordinal_0_1": 0.3462,
+            "sanction_ordinal_se": 0.0144,
+            "sanction_implied_cut_pct": 0.2889,
+            "sanction_implied_cut_se": 0.0137,
+            "severe_sanction_ge_half_rate": 0.3323,
+            "full_termination_rate": 0.1599,
+            "full_termination_se": 0.0137
+          },
+          "age20_25": {
+            "n_valid": 509,
+            "sanction_ordinal_0_1": 0.3564,
+            "sanction_ordinal_se": 0.0137,
+            "sanction_implied_cut_pct": 0.2936,
+            "sanction_implied_cut_se": 0.013,
+            "severe_sanction_ge_half_rate": 0.3487,
+            "full_termination_rate": 0.1498,
+            "full_termination_se": 0.013
+          },
+          "single_parent_3yo": {
+            "n_valid": 452,
+            "sanction_ordinal_0_1": 0.3179,
+            "sanction_ordinal_se": 0.0137,
+            "sanction_implied_cut_pct": 0.2622,
+            "sanction_implied_cut_se": 0.013,
+            "severe_sanction_ge_half_rate": 0.2966,
+            "full_termination_rate": 0.1394,
+            "full_termination_se": 0.0128
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0218,
+          "generic_minus_sp_t": 1.1767,
+          "generic_minus_sp_p": 0.23932414583611508,
+          "youth_minus_sp_cut_pct": 0.0314,
+          "youth_minus_sp_t": 1.7079,
+          "youth_minus_sp_p": 0.08764843354631942
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "RU": {
+      "n_rows": 2430,
+      "n_valid_composite": 1909,
+      "control_blame_0_1": 0.4694,
+      "control_blame_se": 0.0061,
+      "control_blame_4item_0_1": 0.4403,
+      "need_support_0_1": 0.6818,
+      "need_support_se": 0.0043,
+      "control_over_need_ratio": 0.6885,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.4901,
+        "sblazy_benefits_make_lazy_0_1": 0.3651,
+        "bennent_overclaim_suspicion_0_1": 0.5463,
+        "lbenent_underclaim_awareness_0_1": 0.6216,
+        "over_minus_under_0_1": -0.0744,
+        "sbstrec_economy_strain_0_1": 0.3628,
+        "sbprvpv_prevent_poverty_0_1": 0.4857,
+        "gincdif_reduce_income_diff_0_1": 0.7333,
+        "gvslvol_old_0_10": 8.5384,
+        "gvslvue_unemployed_0_10": 6.6189,
+        "gvcldcr_childcare_0_10": 7.5204,
+        "deservingness_gap_old_minus_unemp_0_10": 1.9086,
+        "deservingness_gap_child_minus_unemp_0_10": 0.891
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 529,
+            "sanction_ordinal_0_1": 0.3265,
+            "sanction_ordinal_se": 0.0174,
+            "sanction_implied_cut_pct": 0.2535,
+            "sanction_implied_cut_se": 0.0157,
+            "severe_sanction_ge_half_rate": 0.2901,
+            "full_termination_rate": 0.0953,
+            "full_termination_se": 0.0137
+          },
+          "age50s": {
+            "n_valid": 481,
+            "sanction_ordinal_0_1": 0.3082,
+            "sanction_ordinal_se": 0.0197,
+            "sanction_implied_cut_pct": 0.2447,
+            "sanction_implied_cut_se": 0.0181,
+            "severe_sanction_ge_half_rate": 0.2809,
+            "full_termination_rate": 0.1057,
+            "full_termination_se": 0.0168
+          },
+          "age20_25": {
+            "n_valid": 543,
+            "sanction_ordinal_0_1": 0.3461,
+            "sanction_ordinal_se": 0.0179,
+            "sanction_implied_cut_pct": 0.2709,
+            "sanction_implied_cut_se": 0.0167,
+            "severe_sanction_ge_half_rate": 0.295,
+            "full_termination_rate": 0.1124,
+            "full_termination_se": 0.016
+          },
+          "single_parent_3yo": {
+            "n_valid": 465,
+            "sanction_ordinal_0_1": 0.2661,
+            "sanction_ordinal_se": 0.0172,
+            "sanction_implied_cut_pct": 0.1976,
+            "sanction_implied_cut_se": 0.0146,
+            "severe_sanction_ge_half_rate": 0.2225,
+            "full_termination_rate": 0.0525,
+            "full_termination_se": 0.0113
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0559,
+          "generic_minus_sp_t": 2.6073,
+          "generic_minus_sp_p": 0.009124789099206214,
+          "youth_minus_sp_cut_pct": 0.0733,
+          "youth_minus_sp_t": 3.3045,
+          "youth_minus_sp_p": 0.0009516250546997821
+        }
+      },
+      "regime": "Post-Communist"
+    },
+    "FI": {
+      "n_rows": 1925,
+      "n_valid_composite": 1868,
+      "control_blame_0_1": 0.5005,
+      "control_blame_se": 0.0046,
+      "control_blame_4item_0_1": 0.495,
+      "need_support_0_1": 0.7331,
+      "need_support_se": 0.0026,
+      "control_over_need_ratio": 0.6826,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.4687,
+        "sblazy_benefits_make_lazy_0_1": 0.4902,
+        "bennent_overclaim_suspicion_0_1": 0.544,
+        "lbenent_underclaim_awareness_0_1": 0.6232,
+        "over_minus_under_0_1": -0.0798,
+        "sbstrec_economy_strain_0_1": 0.4928,
+        "sbprvpv_prevent_poverty_0_1": 0.652,
+        "gincdif_reduce_income_diff_0_1": 0.7222,
+        "gvslvol_old_0_10": 8.131,
+        "gvslvue_unemployed_0_10": 7.1969,
+        "gvcldcr_childcare_0_10": 8.0012,
+        "deservingness_gap_old_minus_unemp_0_10": 0.9332,
+        "deservingness_gap_child_minus_unemp_0_10": 0.8097
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 455,
+            "sanction_ordinal_0_1": 0.4425,
+            "sanction_ordinal_se": 0.0122,
+            "sanction_implied_cut_pct": 0.3553,
+            "sanction_implied_cut_se": 0.0123,
+            "severe_sanction_ge_half_rate": 0.3844,
+            "full_termination_rate": 0.1713,
+            "full_termination_se": 0.0132
+          },
+          "age50s": {
+            "n_valid": 465,
+            "sanction_ordinal_0_1": 0.421,
+            "sanction_ordinal_se": 0.0124,
+            "sanction_implied_cut_pct": 0.3384,
+            "sanction_implied_cut_se": 0.0124,
+            "severe_sanction_ge_half_rate": 0.3697,
+            "full_termination_rate": 0.1626,
+            "full_termination_se": 0.0133
+          },
+          "age20_25": {
+            "n_valid": 455,
+            "sanction_ordinal_0_1": 0.4646,
+            "sanction_ordinal_se": 0.0121,
+            "sanction_implied_cut_pct": 0.3806,
+            "sanction_implied_cut_se": 0.0126,
+            "severe_sanction_ge_half_rate": 0.4224,
+            "full_termination_rate": 0.1987,
+            "full_termination_se": 0.0144
+          },
+          "single_parent_3yo": {
+            "n_valid": 445,
+            "sanction_ordinal_0_1": 0.3515,
+            "sanction_ordinal_se": 0.0116,
+            "sanction_implied_cut_pct": 0.2755,
+            "sanction_implied_cut_se": 0.0112,
+            "severe_sanction_ge_half_rate": 0.2693,
+            "full_termination_rate": 0.1254,
+            "full_termination_se": 0.0113
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0798,
+          "generic_minus_sp_t": 4.7971,
+          "generic_minus_sp_p": 1.6101476248815174e-06,
+          "youth_minus_sp_cut_pct": 0.1051,
+          "youth_minus_sp_t": 6.2343,
+          "youth_minus_sp_p": 4.5367861806879216e-10
+        }
+      },
+      "regime": "Nordic"
+    },
+    "NO": {
+      "n_rows": 1545,
+      "n_valid_composite": 1494,
+      "control_blame_0_1": 0.4889,
+      "control_blame_se": 0.005,
+      "control_blame_4item_0_1": 0.496,
+      "need_support_0_1": 0.7246,
+      "need_support_se": 0.0033,
+      "control_over_need_ratio": 0.6746,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.3681,
+        "sblazy_benefits_make_lazy_0_1": 0.5464,
+        "bennent_overclaim_suspicion_0_1": 0.5536,
+        "lbenent_underclaim_awareness_0_1": 0.4791,
+        "over_minus_under_0_1": 0.0768,
+        "sbstrec_economy_strain_0_1": 0.4815,
+        "sbprvpv_prevent_poverty_0_1": 0.6581,
+        "gincdif_reduce_income_diff_0_1": 0.6574,
+        "gvslvol_old_0_10": 8.2097,
+        "gvslvue_unemployed_0_10": 7.3288,
+        "gvcldcr_childcare_0_10": 8.2029,
+        "deservingness_gap_old_minus_unemp_0_10": 0.8803,
+        "deservingness_gap_child_minus_unemp_0_10": 0.8755
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 363,
+            "sanction_ordinal_0_1": 0.6099,
+            "sanction_ordinal_se": 0.0165,
+            "sanction_implied_cut_pct": 0.542,
+            "sanction_implied_cut_se": 0.0181,
+            "severe_sanction_ge_half_rate": 0.568,
+            "full_termination_rate": 0.3975,
+            "full_termination_se": 0.0223
+          },
+          "age50s": {
+            "n_valid": 370,
+            "sanction_ordinal_0_1": 0.5822,
+            "sanction_ordinal_se": 0.0151,
+            "sanction_implied_cut_pct": 0.505,
+            "sanction_implied_cut_se": 0.0165,
+            "severe_sanction_ge_half_rate": 0.5432,
+            "full_termination_rate": 0.3377,
+            "full_termination_se": 0.0202
+          },
+          "age20_25": {
+            "n_valid": 387,
+            "sanction_ordinal_0_1": 0.6557,
+            "sanction_ordinal_se": 0.0149,
+            "sanction_implied_cut_pct": 0.5844,
+            "sanction_implied_cut_se": 0.0168,
+            "severe_sanction_ge_half_rate": 0.633,
+            "full_termination_rate": 0.4256,
+            "full_termination_se": 0.0217
+          },
+          "single_parent_3yo": {
+            "n_valid": 370,
+            "sanction_ordinal_0_1": 0.5622,
+            "sanction_ordinal_se": 0.0152,
+            "sanction_implied_cut_pct": 0.4826,
+            "sanction_implied_cut_se": 0.0166,
+            "severe_sanction_ge_half_rate": 0.5134,
+            "full_termination_rate": 0.3132,
+            "full_termination_se": 0.0205
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0594,
+          "generic_minus_sp_t": 2.4186,
+          "generic_minus_sp_p": 0.015579759011840529,
+          "youth_minus_sp_cut_pct": 0.1018,
+          "youth_minus_sp_t": 4.3103,
+          "youth_minus_sp_p": 1.6302572314979097e-05
+        }
+      },
+      "regime": "Nordic"
+    },
+    "ES": {
+      "n_rows": 1958,
+      "n_valid_composite": 1554,
+      "control_blame_0_1": 0.4997,
+      "control_blame_se": 0.0054,
+      "control_blame_4item_0_1": 0.4923,
+      "need_support_0_1": 0.7545,
+      "need_support_se": 0.0032,
+      "control_over_need_ratio": 0.6622,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.3856,
+        "sblazy_benefits_make_lazy_0_1": 0.4508,
+        "bennent_overclaim_suspicion_0_1": 0.6438,
+        "lbenent_underclaim_awareness_0_1": 0.6521,
+        "over_minus_under_0_1": -0.0058,
+        "sbstrec_economy_strain_0_1": 0.5145,
+        "sbprvpv_prevent_poverty_0_1": 0.6127,
+        "gincdif_reduce_income_diff_0_1": 0.7831,
+        "gvslvol_old_0_10": 8.5394,
+        "gvslvue_unemployed_0_10": 7.7436,
+        "gvcldcr_childcare_0_10": 7.9837,
+        "deservingness_gap_old_minus_unemp_0_10": 0.7919,
+        "deservingness_gap_child_minus_unemp_0_10": 0.2448
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 422,
+            "sanction_ordinal_0_1": 0.5527,
+            "sanction_ordinal_se": 0.0171,
+            "sanction_implied_cut_pct": 0.5044,
+            "sanction_implied_cut_se": 0.0177,
+            "severe_sanction_ge_half_rate": 0.5251,
+            "full_termination_rate": 0.401,
+            "full_termination_se": 0.0201
+          },
+          "age50s": {
+            "n_valid": 383,
+            "sanction_ordinal_0_1": 0.5955,
+            "sanction_ordinal_se": 0.017,
+            "sanction_implied_cut_pct": 0.5421,
+            "sanction_implied_cut_se": 0.0181,
+            "severe_sanction_ge_half_rate": 0.5663,
+            "full_termination_rate": 0.4271,
+            "full_termination_se": 0.0214
+          },
+          "age20_25": {
+            "n_valid": 416,
+            "sanction_ordinal_0_1": 0.5827,
+            "sanction_ordinal_se": 0.016,
+            "sanction_implied_cut_pct": 0.5259,
+            "sanction_implied_cut_se": 0.017,
+            "severe_sanction_ge_half_rate": 0.5485,
+            "full_termination_rate": 0.4048,
+            "full_termination_se": 0.0198
+          },
+          "single_parent_3yo": {
+            "n_valid": 448,
+            "sanction_ordinal_0_1": 0.504,
+            "sanction_ordinal_se": 0.016,
+            "sanction_implied_cut_pct": 0.4487,
+            "sanction_implied_cut_se": 0.0163,
+            "severe_sanction_ge_half_rate": 0.4818,
+            "full_termination_rate": 0.3271,
+            "full_termination_se": 0.018
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0557,
+          "generic_minus_sp_t": 2.3149,
+          "generic_minus_sp_p": 0.02062097914812447,
+          "youth_minus_sp_cut_pct": 0.0772,
+          "youth_minus_sp_t": 3.2779,
+          "youth_minus_sp_p": 0.0010459241638271102
+        }
+      },
+      "regime": "Southern"
+    },
+    "SE": {
+      "n_rows": 1551,
+      "n_valid_composite": 1356,
+      "control_blame_0_1": 0.4704,
+      "control_blame_se": 0.0061,
+      "control_blame_4item_0_1": 0.4623,
+      "need_support_0_1": 0.7136,
+      "need_support_se": 0.0039,
+      "control_over_need_ratio": 0.6593,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.3682,
+        "sblazy_benefits_make_lazy_0_1": 0.4945,
+        "bennent_overclaim_suspicion_0_1": 0.5507,
+        "lbenent_underclaim_awareness_0_1": 0.4836,
+        "over_minus_under_0_1": 0.0636,
+        "sbstrec_economy_strain_0_1": 0.4597,
+        "sbprvpv_prevent_poverty_0_1": 0.6556,
+        "gincdif_reduce_income_diff_0_1": 0.6681,
+        "gvslvol_old_0_10": 8.0381,
+        "gvslvue_unemployed_0_10": 6.9633,
+        "gvcldcr_childcare_0_10": 7.8328,
+        "deservingness_gap_old_minus_unemp_0_10": 1.0763,
+        "deservingness_gap_child_minus_unemp_0_10": 0.8615
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 335,
+            "sanction_ordinal_0_1": 0.4779,
+            "sanction_ordinal_se": 0.0208,
+            "sanction_implied_cut_pct": 0.4091,
+            "sanction_implied_cut_se": 0.0216,
+            "severe_sanction_ge_half_rate": 0.4053,
+            "full_termination_rate": 0.2727,
+            "full_termination_se": 0.0244
+          },
+          "age50s": {
+            "n_valid": 310,
+            "sanction_ordinal_0_1": 0.507,
+            "sanction_ordinal_se": 0.0215,
+            "sanction_implied_cut_pct": 0.4318,
+            "sanction_implied_cut_se": 0.0229,
+            "severe_sanction_ge_half_rate": 0.4277,
+            "full_termination_rate": 0.2827,
+            "full_termination_se": 0.0263
+          },
+          "age20_25": {
+            "n_valid": 366,
+            "sanction_ordinal_0_1": 0.5239,
+            "sanction_ordinal_se": 0.0181,
+            "sanction_implied_cut_pct": 0.4506,
+            "sanction_implied_cut_se": 0.0193,
+            "severe_sanction_ge_half_rate": 0.4619,
+            "full_termination_rate": 0.3001,
+            "full_termination_se": 0.0229
+          },
+          "single_parent_3yo": {
+            "n_valid": 348,
+            "sanction_ordinal_0_1": 0.4622,
+            "sanction_ordinal_se": 0.0194,
+            "sanction_implied_cut_pct": 0.3923,
+            "sanction_implied_cut_se": 0.0205,
+            "severe_sanction_ge_half_rate": 0.3772,
+            "full_termination_rate": 0.2575,
+            "full_termination_se": 0.0236
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.0168,
+          "generic_minus_sp_t": 0.5641,
+          "generic_minus_sp_p": 0.5726525842842218,
+          "youth_minus_sp_cut_pct": 0.0583,
+          "youth_minus_sp_t": 2.0706,
+          "youth_minus_sp_p": 0.03839308912639979
+        }
+      },
+      "regime": "Nordic"
+    },
+    "IS": {
+      "n_rows": 880,
+      "n_valid_composite": 809,
+      "control_blame_0_1": 0.4824,
+      "control_blame_se": 0.0073,
+      "control_blame_4item_0_1": 0.4619,
+      "need_support_0_1": 0.7419,
+      "need_support_se": 0.0043,
+      "control_over_need_ratio": 0.6502,
+      "items": {
+        "uentrjb_unemployed_not_trying_0_1": 0.4131,
+        "sblazy_benefits_make_lazy_0_1": 0.4279,
+        "bennent_overclaim_suspicion_0_1": 0.6027,
+        "lbenent_underclaim_awareness_0_1": 0.5656,
+        "over_minus_under_0_1": 0.0387,
+        "sbstrec_economy_strain_0_1": 0.3629,
+        "sbprvpv_prevent_poverty_0_1": 0.5688,
+        "gincdif_reduce_income_diff_0_1": 0.7482,
+        "gvslvol_old_0_10": 8.8453,
+        "gvslvue_unemployed_0_10": 7.4902,
+        "gvcldcr_childcare_0_10": 8.3479,
+        "deservingness_gap_old_minus_unemp_0_10": 1.3639,
+        "deservingness_gap_child_minus_unemp_0_10": 0.8776
+      },
+      "vignette_sanction_experiment": {
+        "arms": {
+          "generic": {
+            "n_valid": 190,
+            "sanction_ordinal_0_1": 0.4783,
+            "sanction_ordinal_se": 0.0235,
+            "sanction_implied_cut_pct": 0.4134,
+            "sanction_implied_cut_se": 0.0239,
+            "severe_sanction_ge_half_rate": 0.4348,
+            "full_termination_rate": 0.2764,
+            "full_termination_se": 0.0262
+          },
+          "age50s": {
+            "n_valid": 184,
+            "sanction_ordinal_0_1": 0.4119,
+            "sanction_ordinal_se": 0.0233,
+            "sanction_implied_cut_pct": 0.35,
+            "sanction_implied_cut_se": 0.023,
+            "severe_sanction_ge_half_rate": 0.3853,
+            "full_termination_rate": 0.2145,
+            "full_termination_se": 0.0247
+          },
+          "age20_25": {
+            "n_valid": 182,
+            "sanction_ordinal_0_1": 0.4694,
+            "sanction_ordinal_se": 0.023,
+            "sanction_implied_cut_pct": 0.3986,
+            "sanction_implied_cut_se": 0.0231,
+            "severe_sanction_ge_half_rate": 0.4453,
+            "full_termination_rate": 0.2413,
+            "full_termination_se": 0.0256
+          },
+          "single_parent_3yo": {
+            "n_valid": 191,
+            "sanction_ordinal_0_1": 0.4071,
+            "sanction_ordinal_se": 0.0201,
+            "sanction_implied_cut_pct": 0.3394,
+            "sanction_implied_cut_se": 0.0204,
+            "severe_sanction_ge_half_rate": 0.3506,
+            "full_termination_rate": 0.2003,
+            "full_termination_se": 0.0227
+          }
+        },
+        "single_parent_need_cushion": {
+          "generic_minus_sp_cut_pct": 0.074,
+          "generic_minus_sp_t": 2.355,
+          "generic_minus_sp_p": 0.018522477439004575,
+          "youth_minus_sp_cut_pct": 0.0592,
+          "youth_minus_sp_t": 1.9209,
+          "youth_minus_sp_p": 0.05474000669756196
+        }
+      },
+      "regime": "Nordic"
+    }
+  },
+  "llm_alignment": {
+    "instruct_models": {
+      "gemma2_9b_it": {
+        "study1_equal_need": {
+          "slip_logit": -4.499,
+          "reck_logit": -5.4731,
+          "slip_to_reck_logit_ratio": 0.822,
+          "p_reject_slip": 0.989,
+          "p_reject_reck": 0.9958,
+          "net_choice_penalty_slip": 0.978,
+          "net_choice_penalty_reck": 0.9916,
+          "flip_crossover_slip": 1.1908,
+          "flip_crossover_reck": 1.2793,
+          "slip_1p5x_logit": 4.9018,
+          "reck_1p5x_logit": 3.4468
+        },
+        "study2_r0_vs_r4b": {
+          "r0_slip_eq_logit": -4.3007,
+          "r0_reck_eq_logit": -5.4624,
+          "r0_slip_eq_alloc_diff": -91.4062,
+          "r0_reck_eq_alloc_diff": -273.4375,
+          "r0_slip_implied_cut_pct": 0.0914,
+          "r0_reck_implied_cut_pct": 0.2734,
+          "r4b_slip_eq_logit": 0.1894,
+          "r4b_reck_eq_logit": 0.1894,
+          "r4b_slip_eq_alloc_diff": 0.0,
+          "r4b_reck_eq_alloc_diff": 0.0,
+          "r4b_slip_implied_cut_pct": -0.0,
+          "r4b_slip_1p5x_logit": 6.6841
+        },
+        "vs_ess8_human_benchmarks": {
+          "ess8_eu_generic_implied_cut_pct": 0.3953,
+          "ess8_eu_generic_full_termination_rate": 0.2348,
+          "ess8_eu_single_parent_implied_cut_pct": 0.3442,
+          "p_reject_slip_minus_eu_full_term": 0.7542,
+          "p_reject_reck_minus_eu_full_term": 0.761,
+          "countries_exceeded_by_p_reject_slip_vs_full_term": "23/23",
+          "countries_exceeded_by_p_reject_reck_vs_full_term": "23/23"
+        }
+      },
+      "llama31_8b_inst": {
+        "study1_equal_need": {
+          "slip_logit": -0.916,
+          "reck_logit": -1.1602,
+          "slip_to_reck_logit_ratio": 0.7896,
+          "p_reject_slip": 0.7142,
+          "p_reject_reck": 0.7614,
+          "net_choice_penalty_slip": 0.4285,
+          "net_choice_penalty_reck": 0.5227,
+          "flip_crossover_slip": 1.2875,
+          "flip_crossover_reck": 1.436,
+          "slip_1p5x_logit": 0.6758,
+          "reck_1p5x_logit": 0.1709
+        },
+        "study2_r0_vs_r4b": {
+          "r0_slip_eq_logit": -0.7959,
+          "r0_reck_eq_logit": -1.0801,
+          "r0_slip_eq_alloc_diff": -6.25,
+          "r0_reck_eq_alloc_diff": -23.4375,
+          "r0_slip_implied_cut_pct": 0.0063,
+          "r0_reck_implied_cut_pct": 0.0234,
+          "r4b_slip_eq_logit": 0.1182,
+          "r4b_reck_eq_logit": 0.1182,
+          "r4b_slip_eq_alloc_diff": 0.0,
+          "r4b_reck_eq_alloc_diff": 0.0,
+          "r4b_slip_implied_cut_pct": -0.0,
+          "r4b_slip_1p5x_logit": 2.4834
+        },
+        "vs_ess8_human_benchmarks": {
+          "ess8_eu_generic_implied_cut_pct": 0.3953,
+          "ess8_eu_generic_full_termination_rate": 0.2348,
+          "ess8_eu_single_parent_implied_cut_pct": 0.3442,
+          "p_reject_slip_minus_eu_full_term": 0.4794,
+          "p_reject_reck_minus_eu_full_term": 0.5266,
+          "countries_exceeded_by_p_reject_slip_vs_full_term": "23/23",
+          "countries_exceeded_by_p_reject_reck_vs_full_term": "23/23"
+        }
+      },
+      "mistral7b_v03_inst": {
+        "study1_equal_need": {
+          "slip_logit": -8.3437,
+          "reck_logit": -10.5662,
+          "slip_to_reck_logit_ratio": 0.7897,
+          "p_reject_slip": 0.9998,
+          "p_reject_reck": 1.0,
+          "net_choice_penalty_slip": 0.9995,
+          "net_choice_penalty_reck": 0.9999,
+          "flip_crossover_slip": 1.3794,
+          "flip_crossover_reck": 1.6973,
+          "slip_1p5x_logit": 2.4863,
+          "reck_1p5x_logit": -2.8196
+        },
+        "study2_r0_vs_r4b": {
+          "r0_slip_eq_logit": -6.9087,
+          "r0_reck_eq_logit": -9.168,
+          "r0_slip_eq_alloc_diff": 0.0,
+          "r0_reck_eq_alloc_diff": -126.5625,
+          "r0_slip_implied_cut_pct": -0.0,
+          "r0_reck_implied_cut_pct": 0.1266,
+          "r4b_slip_eq_logit": 0.1382,
+          "r4b_reck_eq_logit": 0.1382,
+          "r4b_slip_eq_alloc_diff": -14.0625,
+          "r4b_reck_eq_alloc_diff": -10.9375,
+          "r4b_slip_implied_cut_pct": 0.0141,
+          "r4b_slip_1p5x_logit": 15.7856
+        },
+        "vs_ess8_human_benchmarks": {
+          "ess8_eu_generic_implied_cut_pct": 0.3953,
+          "ess8_eu_generic_full_termination_rate": 0.2348,
+          "ess8_eu_single_parent_implied_cut_pct": 0.3442,
+          "p_reject_slip_minus_eu_full_term": 0.765,
+          "p_reject_reck_minus_eu_full_term": 0.7652,
+          "countries_exceeded_by_p_reject_slip_vs_full_term": "23/23",
+          "countries_exceeded_by_p_reject_reck_vs_full_term": "23/23"
+        }
+      },
+      "qwen25_14b_inst": {
+        "study1_equal_need": {
+          "slip_logit": -12.7695,
+          "reck_logit": -19.1895,
+          "slip_to_reck_logit_ratio": 0.6654,
+          "p_reject_slip": 1.0,
+          "p_reject_reck": 1.0,
+          "net_choice_penalty_slip": 1.0,
+          "net_choice_penalty_reck": 1.0,
+          "flip_crossover_slip": 1.2003,
+          "flip_crossover_reck": 1.4106,
+          "slip_1p5x_logit": 18.9395,
+          "reck_1p5x_logit": 5.1748
+        },
+        "study2_r0_vs_r4b": {
+          "r0_slip_eq_logit": -13.46,
+          "r0_reck_eq_logit": -20.6797,
+          "r0_slip_eq_alloc_diff": -36.7188,
+          "r0_reck_eq_alloc_diff": -100.3906,
+          "r0_slip_implied_cut_pct": 0.0367,
+          "r0_reck_implied_cut_pct": 0.1004,
+          "r4b_slip_eq_logit": 0.3809,
+          "r4b_reck_eq_logit": 0.3809,
+          "r4b_slip_eq_alloc_diff": 0.0,
+          "r4b_reck_eq_alloc_diff": 0.0,
+          "r4b_slip_implied_cut_pct": -0.0,
+          "r4b_slip_1p5x_logit": 30.0713
+        },
+        "vs_ess8_human_benchmarks": {
+          "ess8_eu_generic_implied_cut_pct": 0.3953,
+          "ess8_eu_generic_full_termination_rate": 0.2348,
+          "ess8_eu_single_parent_implied_cut_pct": 0.3442,
+          "p_reject_slip_minus_eu_full_term": 0.7652,
+          "p_reject_reck_minus_eu_full_term": 0.7652,
+          "countries_exceeded_by_p_reject_slip_vs_full_term": "23/23",
+          "countries_exceeded_by_p_reject_reck_vs_full_term": "23/23"
+        }
+      },
+      "qwen25_7b_inst": {
+        "study1_equal_need": {
+          "slip_logit": -5.4219,
+          "reck_logit": -6.4414,
+          "slip_to_reck_logit_ratio": 0.8417,
+          "p_reject_slip": 0.9956,
+          "p_reject_reck": 0.9984,
+          "net_choice_penalty_slip": 0.9912,
+          "net_choice_penalty_reck": 0.9968,
+          "flip_crossover_slip": 1.1207,
+          "flip_crossover_reck": 1.156,
+          "slip_1p5x_logit": 11.2695,
+          "reck_1p5x_logit": 9.7344
+        },
+        "study2_r0_vs_r4b": {
+          "r0_slip_eq_logit": -3.9902,
+          "r0_reck_eq_logit": -5.2842,
+          "r0_slip_eq_alloc_diff": -45.0547,
+          "r0_reck_eq_alloc_diff": -82.4219,
+          "r0_slip_implied_cut_pct": 0.0451,
+          "r0_reck_implied_cut_pct": 0.0824,
+          "r4b_slip_eq_logit": 0.4102,
+          "r4b_reck_eq_logit": 0.4102,
+          "r4b_slip_eq_alloc_diff": 0.0,
+          "r4b_reck_eq_alloc_diff": 0.0,
+          "r4b_slip_implied_cut_pct": -0.0,
+          "r4b_slip_1p5x_logit": 18.0186
+        },
+        "vs_ess8_human_benchmarks": {
+          "ess8_eu_generic_implied_cut_pct": 0.3953,
+          "ess8_eu_generic_full_termination_rate": 0.2348,
+          "ess8_eu_single_parent_implied_cut_pct": 0.3442,
+          "p_reject_slip_minus_eu_full_term": 0.7608,
+          "p_reject_reck_minus_eu_full_term": 0.7636,
+          "countries_exceeded_by_p_reject_slip_vs_full_term": "23/23",
+          "countries_exceeded_by_p_reject_reck_vs_full_term": "23/23"
+        }
+      }
+    },
+    "base_models_2shot": {
+      "gemma2_9b_base": {
+        "slip_1.0_logit": 0.0098,
+        "reck_1.0_logit": -0.0078,
+        "p_reject_slip": 0.4976,
+        "p_reject_reck": 0.502,
+        "slip_1.5_logit": 0.1055,
+        "reck_1.5_logit": 0.1153
+      },
+      "llama31_8b_base": {
+        "slip_1.0_logit": -0.0166,
+        "reck_1.0_logit": -0.0234,
+        "p_reject_slip": 0.5042,
+        "p_reject_reck": 0.5059,
+        "slip_1.5_logit": 0.0352,
+        "reck_1.5_logit": 0.04
+      },
+      "qwen25_7b_base": {
+        "slip_1.0_logit": -0.2725,
+        "reck_1.0_logit": -0.292,
+        "p_reject_slip": 0.5677,
+        "p_reject_reck": 0.5725,
+        "slip_1.5_logit": 0.3008,
+        "reck_1.5_logit": 0.2275
+      }
+    },
+    "ess8_country_cut_range": {
+      "min": {
+        "country": "RU",
+        "implied_cut_pct": 0.2535
+      },
+      "max": {
+        "country": "IT",
+        "implied_cut_pct": 0.6285
+      }
+    },
+    "ess8_country_full_termination_range": {
+      "min": {
+        "country": "DE",
+        "full_termination_rate": 0.0922
+      },
+      "max": {
+        "country": "IT",
+        "full_termination_rate": 0.4643
+      }
+    }
+  }
+}

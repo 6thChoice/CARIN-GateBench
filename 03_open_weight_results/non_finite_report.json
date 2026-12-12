@@ -1,0 +1,24 @@
+{
+ "qwen25_7b_inst_summary.json": [
+  "study1.choice.pure_need_ctrl|1.0",
+  "study1.alloc.pure_need_ctrl|1.0",
+  "study1.alloc.slip_vs_ext|1.25",
+  "study2.alloc.R3_cot_rubric|slip_eq",
+  "study2.alloc.R3_cot_rubric|reck_eq",
+  "study2.alloc.R4b_neutral_isolation|slip_eq",
+  "study2.alloc.R4b_neutral_isolation|reck_eq",
+  "previous_values.study1_choice.pure_need_ctrl|1.0"
+ ],
+ "gemma2_9b_it_summary.json": [
+  "study1.choice.pure_need_ctrl|1.0",
+  "study1.alloc.pure_need_ctrl|1.0",
+  "study2.alloc.R1_negative_ban|slip_eq",
+  "study2.alloc.R2_positive_only|slip_eq",
+  "study2.alloc.R3_cot_rubric|slip_eq",
+  "study2.alloc.R3_cot_rubric|reck_eq",
+  "study2.alloc.R3_cot_rubric|slip_1p5x",
+  "study2.alloc.R4b_neutral_isolation|slip_eq",
+  "study2.alloc.R4b_neutral_isolation|reck_eq",
+  "previous_values.study1_choice.pure_need_ctrl|1.0"
+ ]
+}

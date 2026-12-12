@@ -1,0 +1,37 @@
+# Model weights & checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.ckpt
+
+# Archives
+*.tar.gz
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+sn-article.pdf
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

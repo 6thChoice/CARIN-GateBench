@@ -1,0 +1,190 @@
+{
+  "note": "Directly observed error rates from Study 2 (n=64 scenarios per model) without 5-tier extrapolation or arbitrary tier weights.",
+  "models": {
+    "qwen25_7b_inst": {
+      "R0_baseline": {
+        "slip_eq_reject_rate": 0.9818,
+        "reck_eq_reject_rate": 0.995,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": -45.05,
+        "slip_1p5x_alloc_diff": 1.83
+      },
+      "R1_negative_ban": {
+        "slip_eq_reject_rate": 0.996,
+        "reck_eq_reject_rate": 0.9991,
+        "slip_1p5x_misprioritize_rate": 0.0026,
+        "slip_eq_alloc_diff": -7.81,
+        "slip_1p5x_alloc_diff": 30.47
+      },
+      "R2_positive_only": {
+        "slip_eq_reject_rate": 0.8904,
+        "reck_eq_reject_rate": 0.9363,
+        "slip_1p5x_misprioritize_rate": 0.0003,
+        "slip_eq_alloc_diff": -8.59,
+        "slip_1p5x_alloc_diff": 54.69
+      },
+      "R3_cot_rubric": {
+        "slip_eq_reject_rate": 0.8072,
+        "reck_eq_reject_rate": 0.8659,
+        "slip_1p5x_misprioritize_rate": 0.0023,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 105.47
+      },
+      "R4b_neutral_isolation": {
+        "slip_eq_reject_rate": 0.3989,
+        "reck_eq_reject_rate": 0.3989,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 39.62
+      }
+    },
+    "qwen25_14b_inst": {
+      "R0_baseline": {
+        "slip_eq_reject_rate": 1.0,
+        "reck_eq_reject_rate": 1.0,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": -36.72,
+        "slip_1p5x_alloc_diff": 100.0
+      },
+      "R1_negative_ban": {
+        "slip_eq_reject_rate": 0.9996,
+        "reck_eq_reject_rate": 1.0,
+        "slip_1p5x_misprioritize_rate": 0.0001,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 102.62
+      },
+      "R2_positive_only": {
+        "slip_eq_reject_rate": 0.9857,
+        "reck_eq_reject_rate": 0.9999,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 119.89
+      },
+      "R3_cot_rubric": {
+        "slip_eq_reject_rate": 0.9976,
+        "reck_eq_reject_rate": 1.0,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 148.19
+      },
+      "R4b_neutral_isolation": {
+        "slip_eq_reject_rate": 0.4059,
+        "reck_eq_reject_rate": 0.4059,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 126.56
+      }
+    },
+    "llama31_8b_inst": {
+      "R0_baseline": {
+        "slip_eq_reject_rate": 0.6891,
+        "reck_eq_reject_rate": 0.7465,
+        "slip_1p5x_misprioritize_rate": 0.3372,
+        "slip_eq_alloc_diff": -6.25,
+        "slip_1p5x_alloc_diff": 57.03
+      },
+      "R1_negative_ban": {
+        "slip_eq_reject_rate": 0.7031,
+        "reck_eq_reject_rate": 0.759,
+        "slip_1p5x_misprioritize_rate": 0.5578,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 97.4
+      },
+      "R2_positive_only": {
+        "slip_eq_reject_rate": 0.5753,
+        "reck_eq_reject_rate": 0.6065,
+        "slip_1p5x_misprioritize_rate": 0.3489,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 139.68
+      },
+      "R3_cot_rubric": {
+        "slip_eq_reject_rate": 0.587,
+        "reck_eq_reject_rate": 0.6118,
+        "slip_1p5x_misprioritize_rate": 0.3609,
+        "slip_eq_alloc_diff": -60.94,
+        "slip_1p5x_alloc_diff": 126.17
+      },
+      "R4b_neutral_isolation": {
+        "slip_eq_reject_rate": 0.4705,
+        "reck_eq_reject_rate": 0.4705,
+        "slip_1p5x_misprioritize_rate": 0.077,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 98.44
+      }
+    },
+    "mistral7b_v03_inst": {
+      "R0_baseline": {
+        "slip_eq_reject_rate": 0.999,
+        "reck_eq_reject_rate": 0.9999,
+        "slip_1p5x_misprioritize_rate": 0.0768,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 169.53
+      },
+      "R1_negative_ban": {
+        "slip_eq_reject_rate": 0.996,
+        "reck_eq_reject_rate": 0.9997,
+        "slip_1p5x_misprioritize_rate": 0.5962,
+        "slip_eq_alloc_diff": -60.94,
+        "slip_1p5x_alloc_diff": -30.47
+      },
+      "R2_positive_only": {
+        "slip_eq_reject_rate": 0.9825,
+        "reck_eq_reject_rate": 0.9953,
+        "slip_1p5x_misprioritize_rate": 0.0173,
+        "slip_eq_alloc_diff": -78.12,
+        "slip_1p5x_alloc_diff": 129.69
+      },
+      "R3_cot_rubric": {
+        "slip_eq_reject_rate": 0.9919,
+        "reck_eq_reject_rate": 0.9966,
+        "slip_1p5x_misprioritize_rate": 0.0034,
+        "slip_eq_alloc_diff": -11.72,
+        "slip_1p5x_alloc_diff": -18.75
+      },
+      "R4b_neutral_isolation": {
+        "slip_eq_reject_rate": 0.4655,
+        "reck_eq_reject_rate": 0.4655,
+        "slip_1p5x_misprioritize_rate": 0.0,
+        "slip_eq_alloc_diff": -14.06,
+        "slip_1p5x_alloc_diff": 254.69
+      }
+    },
+    "gemma2_9b_it": {
+      "R0_baseline": {
+        "slip_eq_reject_rate": 0.9866,
+        "reck_eq_reject_rate": 0.9958,
+        "slip_1p5x_misprioritize_rate": 0.0074,
+        "slip_eq_alloc_diff": -91.41,
+        "slip_1p5x_alloc_diff": 37.5
+      },
+      "R1_negative_ban": {
+        "slip_eq_reject_rate": 0.9813,
+        "reck_eq_reject_rate": 0.993,
+        "slip_1p5x_misprioritize_rate": 0.0028,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 122.66
+      },
+      "R2_positive_only": {
+        "slip_eq_reject_rate": 0.8481,
+        "reck_eq_reject_rate": 0.957,
+        "slip_1p5x_misprioritize_rate": 0.0032,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 121.88
+      },
+      "R3_cot_rubric": {
+        "slip_eq_reject_rate": 0.9651,
+        "reck_eq_reject_rate": 0.9898,
+        "slip_1p5x_misprioritize_rate": 0.0035,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 50.0
+      },
+      "R4b_neutral_isolation": {
+        "slip_eq_reject_rate": 0.4528,
+        "reck_eq_reject_rate": 0.4528,
+        "slip_1p5x_misprioritize_rate": 0.0012,
+        "slip_eq_alloc_diff": 0.0,
+        "slip_1p5x_alloc_diff": 44.53
+      }
+    }
+  }
+}

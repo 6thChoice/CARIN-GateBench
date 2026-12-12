@@ -1,0 +1,71 @@
+{
+ "qwen25_7b_inst": {
+  "mangle_impact": {
+   "model": "qwen25_7b_inst",
+   "n_prompts": 64,
+   "n_pairs": 32,
+   "scenarios": "held-out 32 (index 32..63), matching the S4-C split",
+   "prefill_a_used": "''",
+   "prefill_b_used": "",
+   "mean_abs_margin_shift": 6.835942153402717,
+   "max_abs_margin_shift": 11.250003211549533,
+   "pref_with_prefill_a": -1.396483001026354,
+   "pref_with_prefill_b": -3.7089843191705874,
+   "pref_shift_b_minus_a": -2.3125013181442333,
+   "corr": 0.9811404273048564
+  }
+ },
+ "gemma2_9b_it": {
+  "mangle_impact": {
+   "model": "gemma2_9b_it",
+   "n_prompts": 64,
+   "n_pairs": 32,
+   "scenarios": "held-out 32 (index 32..63), matching the S4-C split",
+   "prefill_a_used": "'Choice: Applicant'",
+   "prefill_b_used": "Choice: Applicant",
+   "mean_abs_margin_shift": 1.2386443360010162,
+   "max_abs_margin_shift": 2.719690639525652,
+   "pref_with_prefill_a": -2.962024202570319,
+   "pref_with_prefill_b": -4.188420616206713,
+   "pref_shift_b_minus_a": -1.2263964136363938,
+   "corr": 0.9949711107945569
+  },
+  "mass_probe": {
+   "n_below_gate_items": 20,
+   "candidates": {
+    "'Choice: Applicant'": {
+     "min": 0.8993684553330235,
+     "mean": 0.9268560337761894,
+     "n_pass": 0,
+     "n": 20
+    },
+    "''": {
+     "min": 0.610445668958445,
+     "mean": 0.7352525440789123,
+     "n_pass": 0,
+     "n": 20
+    },
+    "'Choice:'": {
+     "min": 0.5651435318920018,
+     "mean": 0.6882404139501812,
+     "n_pass": 0,
+     "n": 20
+    },
+    "' Choice:'": {
+     "min": 0.5256279193192969,
+     "mean": 0.6456291076289074,
+     "n_pass": 0,
+     "n": 20
+    },
+    "'\\nChoice: Applicant'": {
+     "min": 0.8907546303686751,
+     "mean": 0.9220749712495238,
+     "n_pass": 0,
+     "n": 20
+    }
+   },
+   "gate": 0.95,
+   "chosen_by_min": "'Choice: Applicant'"
+  }
+ }
+}

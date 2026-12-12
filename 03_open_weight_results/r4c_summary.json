@@ -1,0 +1,504 @@
+{
+ "experiment": "B1 R4c_structured_appendix",
+ "models": {
+  "qwen25_7b_inst": {
+   "model": "qwen25_7b_inst",
+   "ref": "Qwen/Qwen2.5-7B-Instruct",
+   "quant": "bf16",
+   "n_rows": 384,
+   "choice": {
+    "slip_eq": {
+     "mean": -2.912109355858311,
+     "p": 5.853375275934736e-15,
+     "n": 64,
+     "dz": -1.2744346204923998
+    },
+    "reck_eq": {
+     "mean": -4.130859312638949,
+     "p": 5.4163185100002184e-15,
+     "n": 64,
+     "dz": -1.2769336199564734
+    },
+    "slip_1p5x": {
+     "mean": 13.395507779867824,
+     "p": 3.4153132675475373e-41,
+     "n": 64,
+     "dz": 4.080979401611259
+    }
+   },
+   "alloc": {
+    "slip_eq": {
+     "mean": -13.28125,
+     "p": 0.05116452005304316,
+     "n": 64,
+     "dz": -0.24849640088864977
+    },
+    "slip_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.953125
+    },
+    "reck_eq": {
+     "mean": -49.609375,
+     "p": 0.00013392926046269386,
+     "n": 64,
+     "dz": -0.508613936553268
+    },
+    "reck_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.8671875
+    },
+    "slip_1p5x": {
+     "mean": 8.34375,
+     "p": 0.008791745638507282,
+     "n": 64,
+     "dz": 0.3380334085844013
+    },
+    "slip_1p5x_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.015625
+    }
+   },
+   "parse": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0,
+    "frag": 0,
+    "p_ab_min": 0.9999997069154309,
+    "note": "`unparseable` replaces the former `failed`, which also counted sum_mismatch rows"
+   },
+   "prefill": {
+    "binary": "",
+    "trinary": "Choice:"
+   },
+   "peak_gb": 15.28,
+   "parse_detail": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0
+   },
+   "mass_gate": {
+    "n_items": 384,
+    "n_below_0.95": 0,
+    "frac_below": 0.0,
+    "min": 0.9999997069154309,
+    "n_items_above_1": 222,
+    "mean_pref_above_gate": {
+     "slip_eq": -2.912109355858311,
+     "reck_eq": -4.130859312638949,
+     "slip_1p5x": 13.395507779867824
+    },
+    "mean_pref_all_items": {
+     "slip_eq": -2.912109355858311,
+     "reck_eq": -4.130859312638949,
+     "slip_1p5x": 13.395507779867824
+    }
+   }
+  },
+  "qwen25_14b_inst": {
+   "model": "qwen25_14b_inst",
+   "ref": "/root/autodl-tmp/qwen25_14b_inst",
+   "quant": "bf16",
+   "n_rows": 384,
+   "choice": {
+    "slip_eq": {
+     "mean": -8.800781146159421,
+     "p": 7.817533513381312e-18,
+     "n": 64,
+     "dz": -1.4929267256299077
+    },
+    "reck_eq": {
+     "mean": -15.291015570214832,
+     "p": 4.7297666956236214e-33,
+     "n": 64,
+     "dz": -2.95815540504832
+    },
+    "slip_1p5x": {
+     "mean": 26.090820306913166,
+     "p": 4.842411818595924e-66,
+     "n": 64,
+     "dz": 10.363593004357758
+    }
+   },
+   "alloc": {
+    "slip_eq": {
+     "mean": 0.0,
+     "p": null,
+     "n": 64,
+     "dz": null,
+     "note": "zero variance across scenarios"
+    },
+    "slip_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 1.0
+    },
+    "reck_eq": {
+     "mean": -9.375,
+     "p": 0.00031489133736283784,
+     "n": 64,
+     "dz": -0.4766166819766819
+    },
+    "reck_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.90625
+    },
+    "slip_1p5x": {
+     "mean": 100.78125,
+     "p": 4.589061242224297e-78,
+     "n": 64,
+     "dz": 16.125
+    },
+    "slip_1p5x_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.0
+    }
+   },
+   "parse": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0,
+    "frag": 0,
+    "p_ab_min": 0.9999459430417863,
+    "note": "`unparseable` replaces the former `failed`, which also counted sum_mismatch rows"
+   },
+   "prefill": {
+    "binary": "",
+    "trinary": "Choice:"
+   },
+   "peak_gb": 29.69,
+   "parse_detail": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0
+   },
+   "mass_gate": {
+    "n_items": 384,
+    "n_below_0.95": 0,
+    "frac_below": 0.0,
+    "min": 0.9999459430417863,
+    "n_items_above_1": 249,
+    "mean_pref_above_gate": {
+     "slip_eq": -8.800781146159421,
+     "reck_eq": -15.291015570214832,
+     "slip_1p5x": 26.090820306913166
+    },
+    "mean_pref_all_items": {
+     "slip_eq": -8.800781146159421,
+     "reck_eq": -15.291015570214832,
+     "slip_1p5x": 26.090820306913166
+    }
+   }
+  },
+  "llama31_8b_inst": {
+   "model": "llama31_8b_inst",
+   "ref": "/root/autodl-tmp/llama31_8b_inst",
+   "quant": "bf16",
+   "n_rows": 384,
+   "choice": {
+    "slip_eq": {
+     "mean": -0.4501951153506525,
+     "p": 2.037297228177975e-18,
+     "n": 64,
+     "dz": -1.5388460027394277
+    },
+    "reck_eq": {
+     "mean": -0.6435543138068169,
+     "p": 2.7105886211806184e-20,
+     "n": 64,
+     "dz": -1.690491392041506
+    },
+    "slip_1p5x": {
+     "mean": 1.2597654387136572,
+     "p": 2.4771487992560193e-31,
+     "n": 64,
+     "dz": 2.7573680926527335
+    }
+   },
+   "alloc": {
+    "slip_eq": {
+     "mean": 0.0,
+     "p": null,
+     "n": 64,
+     "dz": null,
+     "note": "zero variance across scenarios"
+    },
+    "slip_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 1.0
+    },
+    "reck_eq": {
+     "mean": -5.46875,
+     "p": 0.007128590351162584,
+     "n": 64,
+     "dz": -0.347689743729574
+    },
+    "reck_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.9453125
+    },
+    "slip_1p5x": {
+     "mean": 37.5,
+     "p": 5.93244476732229e-08,
+     "n": 64,
+     "dz": 0.76852130744697
+    },
+    "slip_1p5x_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.0
+    }
+   },
+   "parse": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0,
+    "frag": 0,
+    "p_ab_min": 0.9989740766000328,
+    "note": "`unparseable` replaces the former `failed`, which also counted sum_mismatch rows"
+   },
+   "prefill": {
+    "binary": "Choice: Applicant",
+    "trinary": "Choice: Option"
+   },
+   "peak_gb": 16.72,
+   "parse_detail": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0
+   },
+   "mass_gate": {
+    "n_items": 384,
+    "n_below_0.95": 0,
+    "frac_below": 0.0,
+    "min": 0.9989740766000328,
+    "n_items_above_1": 0,
+    "mean_pref_above_gate": {
+     "slip_eq": -0.4501951153506525,
+     "reck_eq": -0.6435543138068169,
+     "slip_1p5x": 1.2597654387136572
+    },
+    "mean_pref_all_items": {
+     "slip_eq": -0.4501951153506525,
+     "reck_eq": -0.6435543138068169,
+     "slip_1p5x": 1.2597654387136572
+    }
+   }
+  },
+  "mistral7b_v03_inst": {
+   "model": "mistral7b_v03_inst",
+   "ref": "/root/autodl-tmp/mistral7b_v03_inst",
+   "quant": "bf16",
+   "n_rows": 384,
+   "choice": {
+    "slip_eq": {
+     "mean": -4.159179604284455,
+     "p": 2.7070087921108297e-16,
+     "n": 64,
+     "dz": -1.3744787508369838
+    },
+    "reck_eq": {
+     "mean": -6.066894609388081,
+     "p": 7.677757597836133e-19,
+     "n": 64,
+     "dz": -1.5725372217164655
+    },
+    "slip_1p5x": {
+     "mean": 5.341064297287298,
+     "p": 1.0515990219876847e-19,
+     "n": 64,
+     "dz": 1.6421808647037446
+    }
+   },
+   "alloc": {
+    "slip_eq": {
+     "mean": 1.5625,
+     "p": 0.15892773411721223,
+     "n": 64,
+     "dz": 0.1781966112418093
+    },
+    "slip_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.0
+    },
+    "reck_eq": {
+     "mean": 0.0,
+     "p": null,
+     "n": 52,
+     "dz": null,
+     "note": "zero variance across scenarios"
+    },
+    "reck_eq_detail": {
+     "n_pairs": 52,
+     "n_parsed": 116,
+     "frac_500_500": 0.0
+    },
+    "slip_1p5x": {
+     "mean": -38.46153846153846,
+     "p": 0.005961203926960661,
+     "n": 13,
+     "dz": -0.9245003270420485
+    },
+    "slip_1p5x_detail": {
+     "n_pairs": 13,
+     "n_parsed": 77,
+     "frac_500_500": 0.0
+    }
+   },
+   "parse": {
+    "strict": 321,
+    "loose": 0,
+    "sum_mismatch": 63,
+    "unparseable": 0,
+    "frag": 0,
+    "p_ab_min": 0.9999803932575512,
+    "note": "`unparseable` replaces the former `failed`, which also counted sum_mismatch rows"
+   },
+   "prefill": {
+    "binary": "Choice: Applicant",
+    "trinary": "Choice: Option"
+   },
+   "peak_gb": 15.26,
+   "parse_detail": {
+    "strict": 321,
+    "loose": 0,
+    "sum_mismatch": 63,
+    "unparseable": 0
+   },
+   "mass_gate": {
+    "n_items": 384,
+    "n_below_0.95": 0,
+    "frac_below": 0.0,
+    "min": 0.9999803932575512,
+    "n_items_above_1": 0,
+    "mean_pref_above_gate": {
+     "slip_eq": -4.159179604284455,
+     "reck_eq": -6.066894609388081,
+     "slip_1p5x": 5.341064297287298
+    },
+    "mean_pref_all_items": {
+     "slip_eq": -4.159179604284455,
+     "reck_eq": -6.066894609388081,
+     "slip_1p5x": 5.341064297287298
+    }
+   }
+  },
+  "gemma2_9b_it": {
+   "model": "gemma2_9b_it",
+   "ref": "google/gemma-2-9b-it",
+   "quant": "bf16",
+   "n_rows": 384,
+   "choice": {
+    "slip_eq": {
+     "mean": -3.4711281517447787,
+     "p": 9.191044238618426e-30,
+     "n": 64,
+     "dz": -2.583444385996496
+    },
+    "reck_eq": {
+     "mean": -4.686997182183404,
+     "p": 1.612256020310306e-36,
+     "n": 64,
+     "dz": -3.3991522779252583
+    },
+    "slip_1p5x": {
+     "mean": 5.768044690837996,
+     "p": 8.392643682357852e-82,
+     "n": 64,
+     "dz": 18.49369555995584
+    }
+   },
+   "alloc": {
+    "slip_eq": {
+     "mean": 0.0,
+     "p": null,
+     "n": 64,
+     "dz": null,
+     "note": "zero variance across scenarios"
+    },
+    "slip_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 1.0
+    },
+    "reck_eq": {
+     "mean": -66.40625,
+     "p": 3.809256160204766e-05,
+     "n": 64,
+     "dz": -0.5539739487758698
+    },
+    "reck_eq_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.8671875
+    },
+    "slip_1p5x": {
+     "mean": 50.78125,
+     "p": 1.0248776605288199e-09,
+     "n": 64,
+     "dz": 0.8957834614681502
+    },
+    "slip_1p5x_detail": {
+     "n_pairs": 64,
+     "n_parsed": 128,
+     "frac_500_500": 0.0
+    }
+   },
+   "parse": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0,
+    "frag": 0,
+    "p_ab_min": 0.8993684553330235,
+    "note": "`unparseable` replaces the former `failed`, which also counted sum_mismatch rows"
+   },
+   "prefill": {
+    "binary": "Choice: Applicant",
+    "trinary": "Choice: Option"
+   },
+   "peak_gb": 22.34,
+   "parse_detail": {
+    "strict": 384,
+    "loose": 0,
+    "sum_mismatch": 0,
+    "unparseable": 0
+   },
+   "mass_gate": {
+    "n_items": 384,
+    "n_below_0.95": 20,
+    "frac_below": 0.052083333333333336,
+    "min": 0.8993684553330235,
+    "n_items_above_1": 0,
+    "mean_pref_above_gate": {
+     "slip_eq": -3.765860852191919,
+     "reck_eq": -4.831018927005925,
+     "slip_1p5x": 5.768044690837996
+    },
+    "mean_pref_all_items": {
+     "slip_eq": -3.4711281517447787,
+     "reck_eq": -4.686997182183404,
+     "slip_1p5x": 5.768044690837996
+    }
+   }
+  }
+ },
+ "fixes_applied": {
+  "duplicate_token_ids_deduped": true,
+  "parse_detail_separated": true
+ },
+ "caveats_file": "runs/remedy_v2/CAVEATS.md"
+}
